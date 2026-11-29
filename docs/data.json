@@ -4,12 +4,12 @@
  ],
  "news": [
   {
-   "headline": "Central Florida Sun Nov 29 — Melbourne started clear at 59°F this morning; forecast high 77°F, low 69°F, with PM showers developing — rain chances rise to about 51% by 7 PM and showers continue into tonight as the next front approaches; Monday Nov 30 high 78°F, low 67°F, mostly cloudy with a 20% rain chance",
-   "source": "Weather.com / NWS Melbourne",
+   "headline": "Central Florida Sun Nov 29 — NWS Melbourne (discussion issued 2:50 AM ET): mostly dry today with only a slight increase in rain chances this afternoon; rain chances then rise significantly tonight into Monday — as high as 60-80% — and linger through Tuesday as the next front approaches central Florida; highs in the 70s today, overnight lows in the mid to upper 60s, falling to the upper 50s/low 60s northwest of I-4 behind the front Monday night",
+   "source": "NWS Melbourne",
    "date": "2026-11-29"
   },
   {
-   "headline": "St. Johns River flood warnings continue until further notice — NWS Melbourne (updated Nov 29, 4:30 AM ET): near Cocoa the river was at 18.09 feet at 3:15 AM Sun Nov 29, in Major Flood Stage above its 1953 record, forecast to ease only to about 17.6 feet by Dec 5; near Sanford it was at 9.07 feet at 3:30 AM, forecast to crest at 9.2 feet about 1 PM Nov 29; near DeLand it was at 6.39 feet, forecast to crest at 6.6 feet about 1 AM Dec 1, above its 6.33-foot record; all east-central Florida points remain in Major Flood Stage",
+   "headline": "St. Johns River flood warnings continue until further notice — NWS Melbourne updates Sun Nov 29 morning: near Cocoa the river was at 18.1 feet at 7:15 AM, in Major Flood Stage well above its previous record, forecast to decline very slowly to about 17.6 feet by next weekend; near Sanford it was at 9.09 feet at 7:30 AM, forecast to crest at 9.2 feet about 1 AM Mon Nov 30; near DeLand it was at 6.39 feet, forecast to crest at 6.6 feet about 1 AM Dec 1, above its 6.33-foot record; all east-central Florida points remain in Major Flood Stage",
    "source": "NWS Melbourne / NOAA",
    "date": "2026-11-29"
   },
@@ -39,7 +39,7 @@
    "date": "2026-11-13"
   },
   {
-   "headline": "Markets — Wall Street closed its best week in more than a year on Fri Nov 27: Dow rose 591.99 points (1.18%) to 50,774.94, S&P 500 gained 1.60% to 7,297.49 and Nasdaq Composite gained 2.31% to 24,129.50; for the week the S&P 500 gained 5.6%, Nasdaq 6.68% and Dow 5.46%; the Fed's funds rate is 3.75-4.00%, its pre-meeting blackout began Nov 28 through Dec 10, with CME FedWatch pricing about a 98.9% chance of a quarter-point hike at the Dec 8-9 meeting",
+   "headline": "Markets — Wall Street closed its best week in more than a year on Fri Nov 27: Dow rose 591.99 points (1.18%) to 50,774.94, S&P 500 gained 1.60% to 7,297.49 and Nasdaq Composite gained 2.31% to 24,129.50; for the week the S&P 500 gained 5.6%, Nasdaq 6.68% and Dow 5.46%; the 10-year Treasury yield rose to 4.936%; the Fed's funds rate is 3.75-4.00%, its pre-meeting blackout began Nov 28 through Dec 10, with CME FedWatch pricing about a 98.9% chance of a quarter-point hike at the Dec 8-9 meeting",
    "source": "Reuters / CME FedWatch",
    "date": "2026-11-28"
   },
@@ -49,9 +49,9 @@
    "date": "2026-11-24"
   },
   {
-   "headline": "NBA — Orlando Magic beat the Washington Wizards 116-91 on Sat Nov 28 (Franz Wagner 23 points, Tristan da Silva 22 off the bench with six 3-pointers, Jevon Carter 17 in a perfect first half; Magic improve to 8-10); Miami Heat (11-7, winners of eight of their last nine, beat the Knicks 108-105 Fri Nov 27) play at the Cleveland Cavaliers Sun Nov 29 at 3:30 PM ET. NFL — Sun Nov 29 at 1 PM ET: New York Jets at Miami Dolphins (CBS, Hard Rock Stadium) and Tennessee Titans at Jacksonville Jaguars (FOX, EverBank Stadium); Mon Nov 30 at 8:15 PM ET: Carolina Panthers at Tampa Bay Buccaneers (ESPN, Raymond James Stadium)",
+   "headline": "NBA — Orlando Magic beat the Washington Wizards 116-91 on Sat Nov 28 (Franz Wagner 23 points, Tristan da Silva 22 off the bench; Magic improve to 8-10) and play at the Detroit Pistons Sun Nov 29 at 6:00 PM ET; Miami Heat (11-7) play at the Cleveland Cavaliers Sun Nov 29 at 3:30 PM ET. NFL — Sun Nov 29 at 1 PM ET: New York Jets at Miami Dolphins (CBS, Hard Rock Stadium) and Tennessee Titans at Jacksonville Jaguars (FOX, EverBank Stadium); Mon Nov 30 at 8:15 PM ET: Carolina Panthers at Tampa Bay Buccaneers (ESPN, Raymond James Stadium)",
    "source": "Reuters / AP / USA Today",
-   "date": "2026-11-28"
+   "date": "2026-11-29"
   }
  ],
  "newBids": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-11-29T07:38:53-05:00",
+ "updatedAt": "2026-11-29T11:59:47-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS",
