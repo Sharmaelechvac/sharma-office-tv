@@ -4,23 +4,23 @@
   ],
   "news": [
     {
-      "headline": "Central Florida Mon Nov 30 midday — Melbourne 76°F with showers in the vicinity, humidity 91%, wind W 9 mph; today high 77°F, low 68°F, scattered thunderstorms, 50% rain chance (0.11 in); Tue Dec 1 thunderstorms likely, high 75°F, low 67°F, 80% rain chance (0.32 in); River Flood Warning in effect",
-      "source": "Weather.com / NWS Melbourne",
+      "headline": "Central Florida Mon Nov 30 afternoon — Orlando 75°F with showers in the vicinity, humidity 91%, wind W 4 mph; 4 PM scattered thunderstorms, 50% rain chance; tonight showers easing to cloudy, low near 67-68°F; Tue Dec 1 rain/thunderstorms, high 72°F, low 64°F, 70% rain chance (0.33 in)",
+      "source": "Weather.com",
       "date": "2026-11-30"
     },
     {
-      "headline": "St. Johns River Flood Warnings continue until further notice — Mon Nov 30 7:15-7:30 AM ET gauges: near Cocoa 17.99 ft in Major Flood Stage above its previous record, forecast 17.6 ft by Dec 6; near Sanford (Lake Monroe) 9.15 ft, forecast crest 9.2 ft about 1 PM Nov 30; near DeLand 6.44 ft, forecast crest 6.6 ft about 1 AM Dec 1; at Astor 4.28 ft, all points in Major Flood Stage",
-      "source": "CFDR / NOAA National Water Prediction Service / NWS Melbourne",
+      "headline": "NWS Melbourne Flood Warnings continue Mon Nov 30 — updated 8:51-9:04 AM ET for the St. Johns River near Astor, near Cocoa, above Lake Harney, near Sanford and near DeLand, all in Major Flood Stage until further notice; near Cocoa stage was 18.0 ft at 8:15 AM Mon, forecast to fall slowly to 17.6 ft next weekend, flood stage 16.0 ft",
+      "source": "NWS Melbourne / Live Earth Watch",
       "date": "2026-11-30"
     },
     {
-      "headline": "Live Local Act project lands $140 million loan — RXR lent $140 million to Boca Raton-based Group P6 for Spoke Aventura, a 21-story, 363-unit project at 2600 Northeast 203rd Street near Brightline's Aventura stop, with 146 apartments for households earning up to 120% of area median income; work on site has started, completion expected in 2028",
-      "source": "The Real Deal",
+      "headline": "Tampa approves rezoning for 330 apartments in Ybor City — Tampa City Council unanimously approved rezoning Nov 5 for a five-story, up-to-60-foot building at 1605 North Waters Court on a 3.33-acre portion of the former Tampa Park Apartments property, replacing 11 vacant two-story buildings built in 1970; Orlando-based affiliates of Ares Management are developing",
+      "source": "Florida YIMBY",
       "date": "2026-11-30"
     },
     {
-      "headline": "Live Local Act pipeline check-in (data as of Nov 28) — 236 projects in the statewide pipeline totaling over 68,000 new homes, at least 41 projects under construction totaling over 12,000 homes, and at least 4 projects completed with 385 homes open; local governments' first land-use reports are due to FloridaCommerce by Dec 31",
-      "source": "Florida Housing Action Lab",
+      "headline": "Miami Brickell construction loan — SCALE Lending has provided a $345 million loan for Namdar Group's construction of a 42-story, 1,008-unit development at 250 SW 7 St. in Miami's Brickell neighborhood; Walker & Dunlop arranged the floating-rate loan, JMA is general contractor",
+      "source": "Multifamily & Affordable Housing Business",
       "date": "2026-11-30"
     },
     {
@@ -29,8 +29,8 @@
       "date": "2026-11-13"
     },
     {
-      "headline": "Copper holds near $5.56/lb Mon Nov 30 — COMEX spot was $5.56/lb on Nov 30, with a later quote at $5.5730 at 13:10 UTC (open $5.6070, high $5.6530, low $5.5620); North American clean copper scrap jumped 17 cents/lb on Fri Nov 27, with Romex wire up 4 cents/lb, keeping wire and conductor quotes volatile",
-      "source": "GoldPriceTracker / Economies.com / ScrapMonster",
+      "headline": "Copper — worst month in 15 years: WSJ reports copper futures dropped more than 15% in November, their worst month since September 2011, at $5.462/lb and still historically high; COMEX spot was quoted $5.56/lb on Nov 30 (futures open $5.6165, high $5.653, low $5.5205, latest $5.5545 at 2:40 PM EST), and North American clean copper scrap jumped 17 cents/lb on Fri Nov 27, with Romex wire up 4 cents/lb",
+      "source": "WSJ / GoldPriceTracker / ScrapMonster",
       "date": "2026-11-30"
     },
     {
@@ -39,8 +39,8 @@
       "date": "2026-11-13"
     },
     {
-      "headline": "Markets Mon Nov 30 midday — U.S. indexes extending Friday's rebound, S&P 500 up 0.49%, Dow up 0.25% and Nasdaq 100 up 1.01% in early trading after Nov MNI Chicago PMI unexpectedly rose 2.1 to 57.4 vs expectations of a decline to 55.0; 10-year Treasury yield up 4.4 bp to 4.974%; markets pricing a 100% chance of a +25 bp Fed hike at the Dec 8-9 FOMC meeting",
-      "source": "Central Plains Trading / Barchart",
+      "headline": "Markets Mon Nov 30 — stocks poised to start the week in the green after Friday's rally (S&P 500 up 1.60% to 7,297.49, Dow up 1.18% to 50,774.94, Nasdaq Composite up 2.31% to 24,129.50 on Nov 27); Mon morning futures S&P 500 up 0.3%, Dow up 0.1%, Nasdaq 100 up 0.8%; 10-year Treasury yield down slightly to 4.923% as traders price a near-certain +25 bp Fed hike at the Dec 8-9 FOMC meeting, which would lift the target range from 3.75%-4.00% to 4.00%-4.25%",
+      "source": "Investopedia / IC Markets / Financial Adviser",
       "date": "2026-11-30"
     },
     {
@@ -49,8 +49,8 @@
       "date": "2026-11-24"
     },
     {
-      "headline": "Sports Sun Nov 29 finals — NBA: Miami Heat beat the Cleveland Cavaliers 124-119 and Orlando Magic beat the Detroit Pistons 108-101 (Franz Wagner 31 points). NFL: Jacksonville Jaguars beat the Tennessee Titans 37-20 and the New York Jets beat the Miami Dolphins 23-12; Mon Nov 30 at 8:15 PM ET: Carolina Panthers at Tampa Bay Buccaneers on ESPN at Raymond James Stadium",
-      "source": "Scoreboard Roundup / Sports Illustrated / Pro Football Reference",
+      "headline": "Sports Sun Nov 29 finals — NBA: Miami Heat beat the Cleveland Cavaliers 124-119 and Orlando Magic beat the Detroit Pistons 108-101. NFL: Jacksonville Jaguars beat the Tennessee Titans 37-20 (Trevor Lawrence 25 of 31 for 258 yards) and the New York Jets beat the Miami Dolphins 23-12; Mon Nov 30 at 8:15 PM ET: Carolina Panthers at Tampa Bay Buccaneers on ESPN at Raymond James Stadium",
+      "source": "Scoreboard Roundup / Sports Illustrated",
       "date": "2026-11-29"
     }
   ],
@@ -118,7 +118,7 @@
     "2026-11-23"
   ],
   "toSchedule": [],
-  "updatedAt": "2026-11-30T12:25:27-05:00",
+  "updatedAt": "2026-11-30T15:56:59-05:00",
   "toScheduleGroups": [
     {
       "heading": "EXJ ROOT ROUGHS",
