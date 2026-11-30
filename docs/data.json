@@ -57,6 +57,12 @@
   "newBids": [
     {
       "date": "2026-11-30",
+      "project": "Kathleen Imaging Center & Urgent Care: HVAC",
+      "from": "Voss Construction Management, LLC",
+      "received": "Mon 4:46 PM"
+    },
+    {
+      "date": "2026-11-30",
       "project": "CenterWell Pharmacy (Lake Deaton) - The Villages, FL: HVAC",
       "from": "Provost Construction",
       "received": "Mon 4:08 PM"
@@ -102,12 +108,6 @@
       "project": "Bath & Body Works #2056 Lakeside Village - Lakeland, FL: Electrical",
       "from": "Elite Retail Services",
       "received": "Thu 10:51 PM"
-    },
-    {
-      "date": "2026-11-26",
-      "project": "New House - 105 E Orlando St, Orlando, FL: Electrical & HVAC",
-      "from": "BR Ross Construction",
-      "received": "Thu 9:58 AM"
     }
   ],
   "tasks": [
@@ -118,7 +118,7 @@
     "2026-11-23"
   ],
   "toSchedule": [],
-  "updatedAt": "2026-11-30T16:25:50-05:00",
+  "updatedAt": "2026-11-30T17:25:37-05:00",
   "toScheduleGroups": [
     {
       "heading": "EXJ ROOT ROUGHS",
