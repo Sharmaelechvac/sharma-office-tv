@@ -57,6 +57,12 @@
   "newBids": [
     {
       "date": "2026-11-30",
+      "project": "CenterWell Pharmacy (Lake Deaton) - The Villages, FL: HVAC",
+      "from": "Provost Construction",
+      "received": "Mon 4:08 PM"
+    },
+    {
+      "date": "2026-11-30",
       "project": "Stoke Space PPF - Final Bid",
       "from": "Coastal Reconstruction Group",
       "received": "Mon 11:35 AM"
@@ -102,12 +108,6 @@
       "project": "New House - 105 E Orlando St, Orlando, FL: Electrical & HVAC",
       "from": "BR Ross Construction",
       "received": "Thu 9:58 AM"
-    },
-    {
-      "date": "2026-11-25",
-      "project": "Humana CenterWell Clinic (Laurel Manor) - The Villages, FL: HVAC",
-      "from": "Provost Construction",
-      "received": "Wed 4:12 PM"
     }
   ],
   "tasks": [
@@ -118,7 +118,7 @@
     "2026-11-23"
   ],
   "toSchedule": [],
-  "updatedAt": "2026-11-30T15:56:59-05:00",
+  "updatedAt": "2026-11-30T16:25:50-05:00",
   "toScheduleGroups": [
     {
       "heading": "EXJ ROOT ROUGHS",
