@@ -1,184 +1,146 @@
 {
- "ticker": [
-  "LIC. EC13013924 · CAC1823596"
- ],
- "news": [
-  {
-   "headline": "Central Florida Sun Nov 29 PM — NWS Melbourne discussion issued 1:35 PM ET: rain chances increase tonight into Monday (50-60% across the north, expanding southward) and linger through Tuesday as the next front approaches; light to moderate rain expected with 0.5-1.0 inch totals, locally heavier showers possible; a low storm chance Monday afternoon across the Treasure Coast, with any storms capable of lightning and gusts up to 50 mph; Monday highs from the low 70s in the north to the low 80s across the Treasure Coast and Okeechobee",
-   "source": "NWS Melbourne",
-   "date": "2026-11-29"
-  },
-  {
-   "headline": "St. Johns River flood warnings continue until further notice — NWS Melbourne Sun Nov 29 morning updates: near Sanford the river was at 9.1 feet at 7:30 AM, above its previous record, forecast to crest at 9.2 feet tonight and hold 9.0-9.2 feet through the week; near Cocoa it was at 18.1 feet at 7:15 AM in Major Flood Stage, forecast to decline very slowly to about 17.6 feet by next weekend; near DeLand it was at 6.4 feet, forecast to crest at 6.6 feet early this week; all east-central Florida points remain in Major Flood Stage, with more rain tonight (60% chance) and Monday (80% chance) around DeLand",
-   "source": "NWS Melbourne / NOAA",
-   "date": "2026-11-29"
-  },
-  {
-   "headline": "Lakeland leads the nation in declining apartment construction — RentCafe/Yardi report (via Business Observer, Nov 27): Lakeland-Winter Haven is on track to add just 1,066 apartments in 2026, down 74.3% from 2025, the steepest drop in the U.S.; Jacksonville fell 72.4% to 2,063 units; nationally 442,395 apartments are expected to open in 2026, down 27% from 605,768 in 2025",
-   "source": "Business Observer / RentCafe",
-   "date": "2026-11-27"
-  },
-  {
-   "headline": "Florida home sales slowed in October — Florida Realtors (released Nov 16): single-family closed sales fell 10.1% to 19,049 as higher mortgage rates weighed on demand, but the statewide median sale price rose 2.2% to $420,000, the eighth consecutive month of year-over-year gains; condo and townhouse sales fell 5% to 6,862 with the median down 3.3% to $290,000, and new pending single-family sales fell 15.7% to 18,340; next release is Dec 16",
-   "source": "Florida Realtors",
-   "date": "2026-11-16"
-  },
-  {
-   "headline": "Florida's 9th-edition building code takes effect Dec 31, 2026 — the edition in effect on the permit application date governs the work for the life of the permit; the 2026 codes are based on the 2024 International Codes and include the 2023 National Electrical Code, with new flood documentation, coastal corrosion-resistance, site safety plan and vibration monitoring requirements; Miami-Dade portal submissions after 4 PM Dec 30 will be subject to the 2026 edition",
-   "source": "Greenberg Traurig",
-   "date": "2026-11-13"
-  },
-  {
-   "headline": "Copper holds near $5.60/lb into the weekend — LME copper was $11,180.14 a tonne on Nov 29, down 2.24% on Nov 28 after $11,436.52 on Nov 27, while COMEX copper was $5.60/lb on Nov 29, flat on the day; copper remains down sharply on the month after September's highs, keeping wire, cable and conductor-heavy quotes volatile",
-   "source": "MetalpriceAPI / Tindex",
-   "date": "2026-11-29"
-  },
-  {
-   "headline": "HVAC shipments — AHRI data reported by ACHR News: U.S. shipments of central air conditioners and air-source heat pumps rose 27.3% in September to 673,286 units (central AC up 40.9% to 370,855; heat pumps up 13.8% to 302,431, an eighth straight monthly gain), with year-to-date combined shipments up 7.9% to 7.06 million; gas furnace shipments slipped 0.4% in September to 279,746 and are down 4.4% for the year",
-   "source": "ACHR News / AHRI",
-   "date": "2026-11-13"
-  },
-  {
-   "headline": "Markets — Wall Street closed its best week in more than a year on Fri Nov 27: Dow rose 591.99 points (1.18%) to 50,774.94, S&P 500 gained 1.60% to 7,297.49 and Nasdaq Composite gained 2.31% to 24,129.50; for the week the S&P 500 gained 5.6%, Nasdaq 6.68% and Dow 5.46%; the 10-year Treasury yield rose to 4.94%; the Fed's funds rate is 3.75-4.00%, its pre-meeting blackout began Nov 28 through Dec 10, with CME FedWatch pricing about a 99% chance of a quarter-point hike at the Dec 8-9 meeting",
-   "source": "Reuters / CME FedWatch",
-   "date": "2026-11-28"
-  },
-  {
-   "headline": "FHFA Nov 24: the 2027 conforming loan limit for one-unit properties rises to $855,400 in most of the U.S., up $22,650 (2.72%) from 2026, with a high-cost ceiling of $1,283,100; limits will be higher in all but 24 counties, reflecting the rise in average U.S. home values between Q3 2025 and Q3 2026",
-   "source": "FHFA",
-   "date": "2026-11-24"
-  },
-  {
-   "headline": "Sports Sun Nov 29 PM — NBA: Orlando Magic beat the Washington Wizards 116-91 on Sat Nov 28 (Franz Wagner 23 points, Tristan da Silva 22 off the bench; Magic 8-10); Miami Heat (11-7) at Cleveland Cavaliers Sun afternoon and Magic at Detroit Pistons Sun at 6:00 PM ET. NFL live in the 3rd quarter Sun: Jacksonville Jaguars led the Tennessee Titans 31-10 and the New York Jets led the Miami Dolphins 17-6; Mon Nov 30 at 8:15 PM ET: Carolina Panthers at Tampa Bay Buccaneers (ESPN, Raymond James Stadium), with Antoine Winfield Jr. ruled out for Tampa Bay",
-   "source": "StatSummit / HITC / Bleacher Report",
-   "date": "2026-11-29"
-  }
- ],
- "newBids": [
-  {
-   "date": "2026-11-27",
-   "project": "Valvoline Davenport: Electrical & HVAC",
-   "from": "CCS Construction",
-   "received": "Fri 9:25 AM"
-  },
-  {
-   "date": "2026-11-27",
-   "project": "2380 W 25 - Sanford, FL: Electrical & HVAC",
-   "from": "Sovanic, Inc.",
-   "received": "Fri 7:36 AM"
-  },
-  {
-   "date": "2026-11-26",
-   "project": "Bath & Body Works #2056 Lakeside Village - Lakeland, FL: Mechanical",
-   "from": "Elite Retail Services",
-   "received": "Thu 10:53 PM"
-  },
-  {
-   "date": "2026-11-26",
-   "project": "Bath & Body Works #2056 Lakeside Village - Lakeland, FL: HVAC",
-   "from": "Elite Retail Services",
-   "received": "Thu 10:53 PM"
-  },
-  {
-   "date": "2026-11-26",
-   "project": "Bath & Body Works #2056 Lakeside Village - Lakeland, FL: Electrical",
-   "from": "Elite Retail Services",
-   "received": "Thu 10:51 PM"
-  },
-  {
-   "date": "2026-11-26",
-   "project": "New House - 105 E Orlando St, Orlando, FL: Electrical & HVAC",
-   "from": "BR Ross Construction",
-   "received": "Thu 9:58 AM"
-  },
-  {
-   "date": "2026-11-25",
-   "project": "Humana CenterWell Clinic (Laurel Manor) - The Villages, FL: HVAC",
-   "from": "Provost Construction",
-   "received": "Wed 4:12 PM"
-  },
-  {
-   "date": "2026-11-25",
-   "project": "Burlington - Fort Walton Beach, FL",
-   "from": "Summit General Contractors",
-   "received": "Wed 8:04 AM"
-  },
-  {
-   "date": "2026-11-24",
-   "project": "United Airlines MCO Club Remodel - Orlando International Airport: Electrical",
-   "from": "Johnson-Laux Construction",
-   "received": "Tue 4:26 PM"
-  }
- ],
- "tasks": [
-  "2026-11-10",
-  "2026-11-11",
-  "2026-11-12",
-  "2026-11-16",
-  "2026-11-23"
- ],
- "toSchedule": [],
- "updatedAt": "2026-11-29T15:57:00-05:00",
- "toScheduleGroups": [
-  {
-   "heading": "EXJ ROOT ROUGHS",
-   "items": [
+  "ticker": [
+    "LIC. EC13013924 · CAC1823596"
+  ],
+  "news": [
     {
-     "title": "Tue 11/17/2026 — 212 Marion Oaks Golf Rd — ROUGH MECHANICAL (HVAC)",
-     "detail": "EXJ Root"
+      "headline": "Central Florida Sun Nov 29 PM — NWS Melbourne discussion issued 1:35 PM ET: rain chances increase tonight into Monday (50-60% across the north, expanding southward) and linger through Tuesday as the next front approaches; light to moderate rain expected with 0.5-1.0 inch totals, locally heavier showers possible; a low storm chance Monday afternoon across the Treasure Coast, with any storms capable of lightning and gusts up to 50 mph; Monday highs from the low 70s in the north to the low 80s across the Treasure Coast and Okeechobee",
+      "source": "NWS Melbourne",
+      "date": "2026-11-29"
     },
     {
-     "title": "Wed 11/18/2026 — 17385 SW 25th Cir — ROUGH MECHANICAL (HVAC)",
-     "detail": "EXJ Root"
+      "headline": "St. Johns River flood warnings continue until further notice — NWS Melbourne Sun Nov 29 morning updates: near Sanford the river was at 9.1 feet at 7:30 AM, above its previous record, forecast to crest at 9.2 feet tonight and hold 9.0-9.2 feet through the week; near Cocoa it was at 18.1 feet at 7:15 AM in Major Flood Stage, forecast to decline very slowly to about 17.6 feet by next weekend; near DeLand it was at 6.4 feet, forecast to crest at 6.6 feet early this week; all east-central Florida points remain in Major Flood Stage, with more rain tonight (60% chance) and Monday (80% chance) around DeLand",
+      "source": "NWS Melbourne / NOAA",
+      "date": "2026-11-29"
     },
     {
-     "title": "Thu 11/19/2026 — 212 Marion Oaks Golf Rd — ROUGH ELECTRIC",
-     "detail": "EXJ Root"
+      "headline": "Lakeland leads the nation in declining apartment construction — RentCafe/Yardi report (via Business Observer, Nov 27): Lakeland-Winter Haven is on track to add just 1,066 apartments in 2026, down 74.3% from 2025, the steepest drop in the U.S.; Jacksonville fell 72.4% to 2,063 units; nationally 442,395 apartments are expected to open in 2026, down 27% from 605,768 in 2025",
+      "source": "Business Observer / RentCafe",
+      "date": "2026-11-27"
     },
     {
-     "title": "Fri 11/27/2026 — 17385 SW 25th Cir — ROUGH ELECTRIC",
-     "detail": "EXJ Root"
+      "headline": "Florida home sales slowed in October — Florida Realtors (released Nov 16): single-family closed sales fell 10.1% to 19,049 as higher mortgage rates weighed on demand, but the statewide median sale price rose 2.2% to $420,000, the eighth consecutive month of year-over-year gains; condo and townhouse sales fell 5% to 6,862 with the median down 3.3% to $290,000, and new pending single-family sales fell 15.7% to 18,340; next release is Dec 16",
+      "source": "Florida Realtors",
+      "date": "2026-11-16"
     },
     {
-     "title": "Sat 11/28/2026 — 16321 SW 26th Terrace Rd — ROUGH MECHANICAL (HVAC)",
-     "detail": "EXJ Root"
+      "headline": "Florida's 9th-edition building code takes effect Dec 31, 2026 — the edition in effect on the permit application date governs the work for the life of the permit; the 2026 codes are based on the 2024 International Codes and include the 2023 National Electrical Code, with new flood documentation, coastal corrosion-resistance, site safety plan and vibration monitoring requirements; Miami-Dade portal submissions after 4 PM Dec 30 will be subject to the 2026 edition",
+      "source": "Greenberg Traurig",
+      "date": "2026-11-13"
     },
     {
-     "title": "Tue 12/01/2026 — 16321 SW 26th Terrace Rd — ROUGH ELECTRIC",
-     "detail": "EXJ Root"
+      "headline": "Copper holds near $5.60/lb into the weekend — LME copper was $11,180.14 a tonne on Nov 29, down 2.24% on Nov 28 after $11,436.52 on Nov 27, while COMEX copper was $5.60/lb on Nov 29, flat on the day; copper remains down sharply on the month after September's highs, keeping wire, cable and conductor-heavy quotes volatile",
+      "source": "MetalpriceAPI / Tindex",
+      "date": "2026-11-29"
     },
     {
-     "title": "Wed 12/02/2026 — 14065 SW 48th Ave — ROUGH MECHANICAL (HVAC)",
-     "detail": "EXJ Root"
+      "headline": "HVAC shipments — AHRI data reported by ACHR News: U.S. shipments of central air conditioners and air-source heat pumps rose 27.3% in September to 673,286 units (central AC up 40.9% to 370,855; heat pumps up 13.8% to 302,431, an eighth straight monthly gain), with year-to-date combined shipments up 7.9% to 7.06 million; gas furnace shipments slipped 0.4% in September to 279,746 and are down 4.4% for the year",
+      "source": "ACHR News / AHRI",
+      "date": "2026-11-13"
     },
     {
-     "title": "Thu 12/03/2026 — 14065 SW 48th Ave — ROUGH ELECTRIC",
-     "detail": "EXJ Root"
+      "headline": "Markets — Wall Street closed its best week in more than a year on Fri Nov 27: Dow rose 591.99 points (1.18%) to 50,774.94, S&P 500 gained 1.60% to 7,297.49 and Nasdaq Composite gained 2.31% to 24,129.50; for the week the S&P 500 gained 5.6%, Nasdaq 6.68% and Dow 5.46%; the 10-year Treasury yield rose to 4.94%; the Fed's funds rate is 3.75-4.00%, its pre-meeting blackout began Nov 28 through Dec 10, with CME FedWatch pricing about a 99% chance of a quarter-point hike at the Dec 8-9 meeting",
+      "source": "Reuters / CME FedWatch",
+      "date": "2026-11-28"
+    },
+    {
+      "headline": "FHFA Nov 24: the 2027 conforming loan limit for one-unit properties rises to $855,400 in most of the U.S., up $22,650 (2.72%) from 2026, with a high-cost ceiling of $1,283,100; limits will be higher in all but 24 counties, reflecting the rise in average U.S. home values between Q3 2025 and Q3 2026",
+      "source": "FHFA",
+      "date": "2026-11-24"
+    },
+    {
+      "headline": "Sports Sun Nov 29 PM — NBA: Orlando Magic beat the Washington Wizards 116-91 on Sat Nov 28 (Franz Wagner 23 points, Tristan da Silva 22 off the bench; Magic 8-10); Miami Heat (11-7) at Cleveland Cavaliers Sun afternoon and Magic at Detroit Pistons Sun at 6:00 PM ET. NFL live in the 3rd quarter Sun: Jacksonville Jaguars led the Tennessee Titans 31-10 and the New York Jets led the Miami Dolphins 17-6; Mon Nov 30 at 8:15 PM ET: Carolina Panthers at Tampa Bay Buccaneers (ESPN, Raymond James Stadium), with Antoine Winfield Jr. ruled out for Tampa Bay",
+      "source": "StatSummit / HITC / Bleacher Report",
+      "date": "2026-11-29"
     }
-   ]
-  },
-  {
-   "heading": "EXJ ROOT TUGS",
-   "items": [
+  ],
+  "newBids": [
     {
-     "title": "Fri 11/20/2026 — 498 Marion Oaks Golf Rd — TUG INSTALLATION",
-     "detail": "EXJ Root · Morgan Weston · 10:00 AM"
-    }
-   ]
-  },
-  {
-   "heading": "BELLA COLLINA — LOGAN",
-   "items": [
+      "date": "2026-11-27",
+      "project": "Valvoline Davenport: Electrical & HVAC",
+      "from": "CCS Construction",
+      "received": "Fri 9:25 AM"
+    },
     {
-     "title": "Thu 11/19/2026 — Lot 69, 16051 Vetta Dr — HVAC ROUGH",
-     "detail": "Logan Construction · HVAC"
+      "date": "2026-11-27",
+      "project": "2380 W 25 - Sanford, FL: Electrical & HVAC",
+      "from": "Sovanic, Inc.",
+      "received": "Fri 7:36 AM"
+    },
+    {
+      "date": "2026-11-26",
+      "project": "Bath & Body Works #2056 Lakeside Village - Lakeland, FL: Mechanical",
+      "from": "Elite Retail Services",
+      "received": "Thu 10:53 PM"
+    },
+    {
+      "date": "2026-11-26",
+      "project": "Bath & Body Works #2056 Lakeside Village - Lakeland, FL: HVAC",
+      "from": "Elite Retail Services",
+      "received": "Thu 10:53 PM"
+    },
+    {
+      "date": "2026-11-26",
+      "project": "Bath & Body Works #2056 Lakeside Village - Lakeland, FL: Electrical",
+      "from": "Elite Retail Services",
+      "received": "Thu 10:51 PM"
+    },
+    {
+      "date": "2026-11-26",
+      "project": "New House - 105 E Orlando St, Orlando, FL: Electrical & HVAC",
+      "from": "BR Ross Construction",
+      "received": "Thu 9:58 AM"
+    },
+    {
+      "date": "2026-11-25",
+      "project": "Humana CenterWell Clinic (Laurel Manor) - The Villages, FL: HVAC",
+      "from": "Provost Construction",
+      "received": "Wed 4:12 PM"
+    },
+    {
+      "date": "2026-11-25",
+      "project": "Burlington - Fort Walton Beach, FL",
+      "from": "Summit General Contractors",
+      "received": "Wed 8:04 AM"
+    },
+    {
+      "date": "2026-11-24",
+      "project": "United Airlines MCO Club Remodel - Orlando International Airport: Electrical",
+      "from": "Johnson-Laux Construction",
+      "received": "Tue 4:26 PM"
     }
-   ]
+  ],
+  "tasks": [
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-16",
+    "2026-11-23"
+  ],
+  "toSchedule": [],
+  "updatedAt": "2026-11-29T23:58:00-05:00",
+  "toScheduleGroups": [
+    {
+      "heading": "EXJ ROOT ROUGHS",
+      "items": [
+        {
+          "title": "Tue 12/01/2026 — 16321 SW 26th Terrace Rd — ROUGH ELECTRIC",
+          "detail": "EXJ Root"
+        },
+        {
+          "title": "Wed 12/02/2026 — 14065 SW 48th Ave — ROUGH MECHANICAL (HVAC)",
+          "detail": "EXJ Root"
+        },
+        {
+          "title": "Thu 12/03/2026 — 14065 SW 48th Ave — ROUGH ELECTRIC",
+          "detail": "EXJ Root"
+        }
+      ]
+    }
+  ],
+  "mySchedule": [],
+  "todayInspections": {
+    "date": "2026-11-29",
+    "entries": []
   }
- ],
- "mySchedule": [],
- "todayInspections": {
-  "date": "2026-11-29",
-  "entries": []
- }
 }
