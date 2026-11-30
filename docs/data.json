@@ -57,6 +57,12 @@
   "newBids": [
     {
       "date": "2026-11-30",
+      "project": "Stoke Space PPF - Final Bid",
+      "from": "Coastal Reconstruction Group",
+      "received": "Mon 11:35 AM"
+    },
+    {
+      "date": "2026-11-30",
       "project": "AYR Wellness - Riverview FL",
       "from": "Marco Contractors, Inc.",
       "received": "Mon 9:35 AM"
@@ -102,12 +108,6 @@
       "project": "Humana CenterWell Clinic (Laurel Manor) - The Villages, FL: HVAC",
       "from": "Provost Construction",
       "received": "Wed 4:12 PM"
-    },
-    {
-      "date": "2026-11-25",
-      "project": "Burlington - Fort Walton Beach, FL",
-      "from": "Summit General Contractors",
-      "received": "Wed 8:04 AM"
     }
   ],
   "tasks": [
@@ -118,7 +118,7 @@
     "2026-11-23"
   ],
   "toSchedule": [],
-  "updatedAt": "2026-11-30T11:59:41-05:00",
+  "updatedAt": "2026-11-30T12:25:27-05:00",
   "toScheduleGroups": [
     {
       "heading": "EXJ ROOT ROUGHS",
