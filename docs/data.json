@@ -4,12 +4,12 @@
   ],
   "news": [
     {
-      "headline": "Central Florida Sun Nov 29 PM — NWS Melbourne discussion issued 1:35 PM ET: rain chances increase tonight into Monday (50-60% across the north, expanding southward) and linger through Tuesday as the next front approaches; light to moderate rain expected with 0.5-1.0 inch totals, locally heavier showers possible; a low storm chance Monday afternoon across the Treasure Coast, with any storms capable of lightning and gusts up to 50 mph; Monday highs from the low 70s in the north to the low 80s across the Treasure Coast and Okeechobee",
-      "source": "NWS Melbourne",
-      "date": "2026-11-29"
+      "headline": "Central Florida Mon Nov 30 — Cold front brings bands of showers today and Tuesday as Atlantic hurricane season ends today: NWS Melbourne says prolonged flooding continues along the St. Johns River with all east-central Florida points in Major Flood Stage after a very wet November; next-24-hour rain mostly below 1 inch in the north and under 0.5 inch south of a Lake Kissimmee-to-Melbourne line, with 1-2 inch pockets possible near and just southeast of I-4; Melbourne today high 77°F, low 68°F, 60% rain chance",
+      "source": "Daytona Beach News-Journal / NWS Melbourne",
+      "date": "2026-11-30"
     },
     {
-      "headline": "St. Johns River flood warnings continue until further notice — NWS Melbourne Sun Nov 29 morning updates: near Sanford the river was at 9.1 feet at 7:30 AM, above its previous record, forecast to crest at 9.2 feet tonight and hold 9.0-9.2 feet through the week; near Cocoa it was at 18.1 feet at 7:15 AM in Major Flood Stage, forecast to decline very slowly to about 17.6 feet by next weekend; near DeLand it was at 6.4 feet, forecast to crest at 6.6 feet early this week; all east-central Florida points remain in Major Flood Stage, with more rain tonight (60% chance) and Monday (80% chance) around DeLand",
+      "headline": "St. Johns River Flood Warnings continue until further notice — NWS Melbourne Sun Nov 29 evening updates: near Cocoa the river was at 18.0 feet at 7:15 PM, in Major Flood Stage above its previous record, forecast to decline very slowly to 17.6 feet by next weekend; near DeLand it was at 6.4 feet at 6:30 PM, forecast to crest at 6.6 feet early this week and hold 6.4-6.6 feet; near Astor it was at 4.3 feet, forecast 4.2-4.4 feet through the week in Major Flood Stage",
       "source": "NWS Melbourne / NOAA",
       "date": "2026-11-29"
     },
@@ -19,38 +19,38 @@
       "date": "2026-11-27"
     },
     {
-      "headline": "Florida home sales slowed in October — Florida Realtors (released Nov 16): single-family closed sales fell 10.1% to 19,049 as higher mortgage rates weighed on demand, but the statewide median sale price rose 2.2% to $420,000, the eighth consecutive month of year-over-year gains; condo and townhouse sales fell 5% to 6,862 with the median down 3.3% to $290,000, and new pending single-family sales fell 15.7% to 18,340; next release is Dec 16",
-      "source": "Florida Realtors",
-      "date": "2026-11-16"
+      "headline": "Construction starts in Naples — McDowell Housing Partners closed $35.9 million in financing and began construction Nov 25 on Clara Landings, an 84-unit affordable development at 4470 Santa Barbara Blvd in Naples, in one four-story elevator-served building financed with Florida Housing Finance Corporation tax-exempt bonds, 4% Low-Income Housing Tax Credits and $10 million in CDBG-DR subordinate financing; completion expected Spring 2028",
+      "source": "McDowell Housing Partners / WiseVoter",
+      "date": "2026-11-25"
     },
     {
-      "headline": "Florida's 9th-edition building code takes effect Dec 31, 2026 — the edition in effect on the permit application date governs the work for the life of the permit; the 2026 codes are based on the 2024 International Codes and include the 2023 National Electrical Code, with new flood documentation, coastal corrosion-resistance, site safety plan and vibration monitoring requirements; Miami-Dade portal submissions after 4 PM Dec 30 will be subject to the 2026 edition",
-      "source": "Greenberg Traurig",
+      "headline": "Florida's 9th-edition building code takes effect Dec 31, 2026 — the edition in effect on the permit application date governs the work for the life of the permit; the 2026 codes are based on the 2024 International Codes and include the 2023 National Electrical Code; Flagler County advises applications submitted after Dec 31 must include plans designed to the 2026 / 9th Edition, and Miami-Dade portal submissions after 4 PM Dec 30 will be subject to the 2026 edition",
+      "source": "Greenberg Traurig / Flagler County",
       "date": "2026-11-13"
     },
     {
-      "headline": "Copper holds near $5.60/lb into the weekend — LME copper was $11,180.14 a tonne on Nov 29, down 2.24% on Nov 28 after $11,436.52 on Nov 27, while COMEX copper was $5.60/lb on Nov 29, flat on the day; copper remains down sharply on the month after September's highs, keeping wire, cable and conductor-heavy quotes volatile",
-      "source": "MetalpriceAPI / Tindex",
-      "date": "2026-11-29"
+      "headline": "Copper edges up Monday but heads for steepest monthly drop since 2011 — benchmark three-month LME copper was up 0.41% at $12,301.50 a tonne by 0700 GMT Mon Nov 30, putting November on track to end more than 13% lower; COMEX spot was $5.56/lb on Nov 30, with Nov 30 futures opening at $5.6165 and trading $5.581-$5.653, keeping wire and conductor quotes volatile after Friday's $5.517/lb COMEX December settlement",
+      "source": "Reuters via OE Digital / GoldPriceTracker",
+      "date": "2026-11-30"
     },
     {
-      "headline": "HVAC shipments — AHRI data reported by ACHR News: U.S. shipments of central air conditioners and air-source heat pumps rose 27.3% in September to 673,286 units (central AC up 40.9% to 370,855; heat pumps up 13.8% to 302,431, an eighth straight monthly gain), with year-to-date combined shipments up 7.9% to 7.06 million; gas furnace shipments slipped 0.4% in September to 279,746 and are down 4.4% for the year",
+      "headline": "HVAC shipments — AHRI data reported by ACHR News Nov 13: U.S. shipments of central air conditioners and air-source heat pumps rose 27.3% in September to 673,286 units (central AC up 40.9% to 370,855; heat pumps up 13.8% to 302,431, an eighth straight monthly gain), with year-to-date combined shipments up 7.9% to 7.06 million; gas furnace shipments slipped 0.4% in September to 279,746 and are down 4.4% for the year",
       "source": "ACHR News / AHRI",
       "date": "2026-11-13"
     },
     {
-      "headline": "Markets — Wall Street closed its best week in more than a year on Fri Nov 27: Dow rose 591.99 points (1.18%) to 50,774.94, S&P 500 gained 1.60% to 7,297.49 and Nasdaq Composite gained 2.31% to 24,129.50; for the week the S&P 500 gained 5.6%, Nasdaq 6.68% and Dow 5.46%; the 10-year Treasury yield rose to 4.94%; the Fed's funds rate is 3.75-4.00%, its pre-meeting blackout began Nov 28 through Dec 10, with CME FedWatch pricing about a 99% chance of a quarter-point hike at the Dec 8-9 meeting",
+      "headline": "Markets — Wall Street closed its best week in more than a year on Fri Nov 27: Dow rose 591.99 points (1.18%) to 50,774.94, S&P 500 gained 1.60% to 7,297.49 and Nasdaq Composite gained 2.31% to 24,129.50; for the week the S&P 500 gained 5.6%, Nasdaq 6.68% and Dow 5.46%; the 10-year Treasury yield rose to 4.94%; CME FedWatch priced about a 99% chance of a quarter-point Fed hike at the Dec 8-9 meeting, with the funds rate at 3.75-4.00% heading into the meeting",
       "source": "Reuters / CME FedWatch",
       "date": "2026-11-28"
     },
     {
-      "headline": "FHFA Nov 24: the 2027 conforming loan limit for one-unit properties rises to $855,400 in most of the U.S., up $22,650 (2.72%) from 2026, with a high-cost ceiling of $1,283,100; limits will be higher in all but 24 counties, reflecting the rise in average U.S. home values between Q3 2025 and Q3 2026",
+      "headline": "FHFA Nov 24: the 2027 conforming loan limit for one-unit properties rises to $855,400 in most of the U.S., up $22,650 (2.72%) from 2026, with a high-cost ceiling of $1,283,100; limits will be higher in all but 24 counties, reflecting the rise in average U.S. home values between Q3 2025 and Q3 2026; new limits take effect Jan 1, 2027",
       "source": "FHFA",
       "date": "2026-11-24"
     },
     {
-      "headline": "Sports Sun Nov 29 PM — NBA: Orlando Magic beat the Washington Wizards 116-91 on Sat Nov 28 (Franz Wagner 23 points, Tristan da Silva 22 off the bench; Magic 8-10); Miami Heat (11-7) at Cleveland Cavaliers Sun afternoon and Magic at Detroit Pistons Sun at 6:00 PM ET. NFL live in the 3rd quarter Sun: Jacksonville Jaguars led the Tennessee Titans 31-10 and the New York Jets led the Miami Dolphins 17-6; Mon Nov 30 at 8:15 PM ET: Carolina Panthers at Tampa Bay Buccaneers (ESPN, Raymond James Stadium), with Antoine Winfield Jr. ruled out for Tampa Bay",
-      "source": "StatSummit / HITC / Bleacher Report",
+      "headline": "Sports Sun Nov 29 finals — NBA: Miami Heat beat the Cleveland Cavaliers 124-119 (Heat 12-7) and Orlando Magic beat the Detroit Pistons 108-101 (Magic 9-10). NFL: Jacksonville Jaguars beat the Tennessee Titans 37-20 and the New York Jets beat the Miami Dolphins 23-12; Mon Nov 30 at 8:15 PM ET: Carolina Panthers at Tampa Bay Buccaneers on ESPN at Raymond James Stadium",
+      "source": "StatSummit / Sports Illustrated / Pro Football Reference",
       "date": "2026-11-29"
     }
   ],
@@ -118,7 +118,7 @@
     "2026-11-23"
   ],
   "toSchedule": [],
-  "updatedAt": "2026-11-29T23:58:00-05:00",
+  "updatedAt": "2026-11-30T07:00:08-05:00",
   "toScheduleGroups": [
     {
       "heading": "EXJ ROOT ROUGHS",
