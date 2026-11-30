@@ -56,6 +56,12 @@
   ],
   "newBids": [
     {
+      "date": "2026-11-30",
+      "project": "AYR Wellness - Riverview FL",
+      "from": "Marco Contractors, Inc.",
+      "received": "Mon 9:35 AM"
+    },
+    {
       "date": "2026-11-27",
       "project": "Valvoline Davenport: Electrical & HVAC",
       "from": "CCS Construction",
@@ -102,12 +108,6 @@
       "project": "Burlington - Fort Walton Beach, FL",
       "from": "Summit General Contractors",
       "received": "Wed 8:04 AM"
-    },
-    {
-      "date": "2026-11-24",
-      "project": "United Airlines MCO Club Remodel - Orlando International Airport: Electrical",
-      "from": "Johnson-Laux Construction",
-      "received": "Tue 4:26 PM"
     }
   ],
   "tasks": [
@@ -118,7 +118,7 @@
     "2026-11-23"
   ],
   "toSchedule": [],
-  "updatedAt": "2026-11-30T07:42:30-05:00",
+  "updatedAt": "2026-11-30T10:26:14-05:00",
   "toScheduleGroups": [
     {
       "heading": "EXJ ROOT ROUGHS",
