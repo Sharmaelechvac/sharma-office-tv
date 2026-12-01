@@ -57,6 +57,12 @@
   "newBids": [
     {
       "date": "2026-12-01",
+      "project": "Valvoline - Davenport: HVAC",
+      "from": "Great Southern Constructors LLC",
+      "received": "Tue 10:25 AM"
+    },
+    {
+      "date": "2026-12-01",
       "project": "Valvoline Kissimmee Copy: Electrical",
       "from": "Great Southern Constructors LLC",
       "received": "Tue 10:24 AM"
@@ -102,12 +108,6 @@
       "project": "2380 W 25 - Sanford, FL: Electrical & HVAC",
       "from": "Sovanic, Inc.",
       "received": "Fri 7:36 AM"
-    },
-    {
-      "date": "2026-11-26",
-      "project": "Bath & Body Works #2056 Lakeside Village - Lakeland, FL: Mechanical",
-      "from": "Elite Retail Services",
-      "received": "Thu 10:53 PM"
     }
   ],
   "tasks": [
@@ -118,7 +118,7 @@
     "2026-11-23"
   ],
   "toSchedule": [],
-  "updatedAt": "2026-12-01T10:53:17-05:00",
+  "updatedAt": "2026-12-01T11:25:43-05:00",
   "toScheduleGroups": [
     {
       "heading": "EXJ ROOT ROUGHS — READY DATES",
