@@ -118,7 +118,7 @@
     "2026-11-23"
   ],
   "toSchedule": [],
-  "updatedAt": "2026-12-01T10:25:34-05:00",
+  "updatedAt": "2026-12-01T10:53:17-05:00",
   "toScheduleGroups": [
     {
       "heading": "EXJ ROOT ROUGHS — READY DATES",
@@ -171,8 +171,8 @@
         "number": "#274269-2026",
         "inspector": "Anthony Prinzi",
         "inspectorPhone": "(352) 816-0843",
-        "status": "Scheduled",
-        "notes": "Permit BLDR-26-09-23299 · EXJ Root · Crew covers"
+        "status": "Approved",
+        "notes": "Permit BLDR-26-09-23299 · EXJ Root · APPROVED — completed Tue Dec 1, 10:17 AM · Checklist General Comments Passed: Yes, comments blank · Marion Civic Access checked 10:46–10:50 AM today"
       },
       {
         "time": "12:59 PM",
@@ -181,8 +181,8 @@
         "number": "#274270-2026",
         "inspector": "Anthony Prinzi",
         "inspectorPhone": "(352) 816-0843",
-        "status": "Scheduled",
-        "notes": "Permit BLDR-26-09-23299 · EXJ Root · Crew covers"
+        "status": "Approved",
+        "notes": "Permit BLDR-26-09-23299 · EXJ Root · APPROVED — completed Tue Dec 1, 10:17 AM · Checklist General Comments Passed: Yes, comments blank · Marion Civic Access checked 10:46–10:50 AM today"
       },
       {
         "time": "1:01 PM",
@@ -191,8 +191,8 @@
         "number": "#274273-2026",
         "inspector": "James Calhoun",
         "inspectorPhone": "Marion Building Safety (352) 438-2400",
-        "status": "Scheduled",
-        "notes": "Permit BLDR-26-09-23294 · EXJ Root · Crew covers"
+        "status": "Approved",
+        "notes": "Permit BLDR-26-09-23294 · EXJ Root · APPROVED — completed Tue Dec 1, 8:34 AM · Checklist General Comments Passed: Yes, comment: \"12/1/26\" · Marion Civic Access checked 10:46–10:50 AM today"
       }
     ]
   }
