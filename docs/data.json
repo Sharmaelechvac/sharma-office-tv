@@ -4,53 +4,53 @@
   ],
   "news": [
     {
-      "headline": "NWS Melbourne afternoon update Tue Dec 1, 1:55 PM ET — rounds of light to moderate rain cross Central Florida as a front stalls just south of the area, isolated afternoon and early-evening lightning storms possible mainly south of Orlando, patchy locally dense fog possible overnight into Wednesday, then drier midweek as high pressure builds",
+      "headline": "Central Florida Wed Dec 2 morning — Melbourne misty at 67°F with humidity 98% at sunrise, cloudy today with a high near 77°F and low near 70°F, rain chance about 20%, north winds to 11 mph; a River Flood Warning remains in effect",
+      "source": "Weather.com",
+      "date": "2026-12-02"
+    },
+    {
+      "headline": "St. Johns River flood warnings hold Wed Dec 2 — NWS Melbourne reissued warnings Tue Dec 1 at 7:54–8:06 PM ET for Astor, DeLand, Sanford, Above Lake Harney and Cocoa, all in Major Flood Stage until further notice; Astor was 4.3 ft at 7:30 PM Tue and DeLand 6.5 ft, forecast to crest near 6.6 ft midweek, with the next statement Wed at 11:00 AM ET",
       "source": "NWS Melbourne",
       "date": "2026-12-01"
     },
     {
-      "headline": "St. Johns River flood warnings hold Tue Dec 1 — all east-central Florida points in Major Flood Stage: Above Lake Harney 12.9 ft at 8:30 AM, Sanford 9.2 ft at 9:30 AM, DeLand 6.5 ft at 9:30 AM and Astor 4.2 ft at 8:30 AM, all forecast to decline only very slowly this week; fresh NWS Melbourne flood warnings were issued at 1:27 PM and 1:31 PM ET, in effect until further notice",
-      "source": "NWS Melbourne / Orlando Citizen",
+      "headline": "Spoke Aventura lands $140 million construction loan — Group P6 is developing the 21-story, 363-unit apartment tower next to Aventura Mall and the Brightline station under Florida's Live Local Act; general contractor Moss is underway on site work, first residents expected in 2028",
+      "source": "REBusinessOnline",
       "date": "2026-12-01"
     },
     {
-      "headline": "Glass House Boca Raton tops out Dec 1 — the nine-story condominium at 280 East Palmetto Park Road in downtown Boca Raton will yield 28 condominium units and a tenth-level rooftop amenity deck; Kaufman Lynn Construction is the general contractor, completion expected late 2027",
-      "source": "Florida YIMBY",
+      "headline": "Taylor Morrison set to build 1,750 homes in Port St. Lucie's Solaeris — the builder plans two communities in the western-corridor master-planned community, one expected to be age-restricted, as Treasure Coast demand continues from South Florida in-migration",
+      "source": "TC Sentinel",
+      "date": "2026-12-02"
+    },
+    {
+      "headline": "Florida Building Code 9th Edition (2026) — the Commission reviewed about 1,500 model code changes and approved 658; Florida moves to the 2023 National Electrical Code, and work exempt from permit now includes accessibility renovations to existing one- and two-family dwellings; the edition takes effect Dec 31, 2026 and the code in effect on the permit application date governs for the life of the permit",
+      "source": "Voelkel Engineering",
       "date": "2026-12-01"
     },
     {
-      "headline": "Florida housing — October single-family closed sales fell 10.1% to 19,049 as higher mortgage rates weighed on demand, while the statewide median sale price rose 2.2% to $420,000, the eighth straight month of year-over-year gains; condo/townhouse median fell 3.3% to $290,000 on 6,862 closings",
-      "source": "Florida Realtors",
+      "headline": "Florida private-provider permit fees — under F.S. 553.791 the building department must reduce the permit fee by its cost savings when a private provider does plan review or inspections; for commercial projects HB 803, effective July 1, 2026, sets minimum reductions of at least 25% for partial scope and at least 50% when the provider performs all required services",
+      "source": "Freedom Code Compliance",
       "date": "2026-12-01"
     },
     {
-      "headline": "Florida Building Code 9th Edition (2026) takes effect Dec 31, 2026 — the edition in effect on the permit application date governs the work for the life of the permit; applications first submitted on or after Dec 31 must comply with the new code, including new flood-documentation and coastal corrosion-resistance rules",
-      "source": "Legal 500 / Greenberg Traurig",
-      "date": "2026-12-01"
+      "headline": "Copper had its worst month since 2011 in November — LME cash copper settled at $12,177/tonne on Mon Nov 30, down 15.7% from the end of October, with three-month copper down about 14% for the month; LME warehouse stocks rose to 346,175 tonnes, the highest since June, while copper spot was quoted at $5.61/lb on Dec 2",
+      "source": "Kalkine / GoldPriceTracker",
+      "date": "2026-12-02"
     },
     {
-      "headline": "Permit cutoff reminder — Miami-Dade says online portal submissions received after 4 PM on Dec 30, 2026 will be subject to the 2026 Florida Building Code; expired applications filed before Dec 30 may qualify for extension only on a written request within 180 days showing the application was not abandoned and was pursued in good faith",
-      "source": "Miami-Dade County",
-      "date": "2026-12-01"
+      "headline": "Trane cold-climate heat pump field trials published — nine sites, mostly in northern U.S. climates, logged more than 37,800 operating hours across two winters and two summers, with reported operation as low as 21 degrees below zero; each site began with a heating-load calculation and equipment sized to meet the home's full heating load at 5 degrees",
+      "source": "Green Home Builder",
+      "date": "2026-12-02"
     },
     {
-      "headline": "Copper rebounds to start December after its worst month since 2011 — LME three-month copper was up 0.9% to $12,201/tonne Tuesday afternoon and COMEX traded around $5.51/lb, after falling nearly 15% in November; LME warehouse inventories rose to 346,175 tonnes, the highest since June",
-      "source": "ForexClub / WSJ",
-      "date": "2026-12-01"
+      "headline": "Markets Wed Dec 2 — the 10-year Treasury yield rose to 5.063%, after hitting 5.076% earlier, the highest since Nov. 19, as equities rallied and markets priced a 25-basis-point Fed hike in December; money markets price about 81 basis points of Fed tightening by June, ahead of Friday's November payrolls and the Fed's Dec. 8–9 meeting",
+      "source": "Morningstar / Dow Jones",
+      "date": "2026-12-02"
     },
     {
-      "headline": "HVAC contractors: federal heat pump credit is gone for 2026 installs — the federal 25C energy efficiency tax credit expired Dec 31, 2025 and is not available for equipment placed in service in 2026, leaving state, utility and local programs as the main incentives; verify program, ENERGY STAR and AHRI matchup requirements before quoting",
-      "source": "Ductless Saves / ECCO Supply",
-      "date": "2026-12-01"
-    },
-    {
-      "headline": "U.S. data Tue Dec 1 — October JOLTS job openings rose to 7.739 million, the highest since May 2024 and above forecasts near 7.45 million; November ISM manufacturing was 55.4, above the 55.0 forecast for an 11th straight month above 50, with prices paid easing to 70.2; the 10-year Treasury yield rose back above 5% to about 5.02% ahead of the Fed's Dec 9 meeting",
-      "source": "BLS / ISM",
-      "date": "2026-12-01"
-    },
-    {
-      "headline": "Sports — NFL Mon Nov 30: Carolina Panthers beat the Tampa Bay Buccaneers 38-20 at Raymond James Stadium (Chuba Hubbard 198 rushing yards, 3 TDs; Bucs fall to 3-8, next host the Chargers Sun Dec 6). NBA Sun Nov 29: Orlando Magic beat the Detroit Pistons 108-101. Tonight Tue Dec 1: Miami Heat (12-7) host the Atlanta Hawks (13-6) at 7:30 PM ET at Kaseya Center",
-      "source": "Buccaneers.com / Action Network",
+      "headline": "Sports — NBA Tue Dec 1: Miami Heat beat the Atlanta Hawks 105-100 at Kaseya Center. Tonight Wed Dec 2: Orlando Magic host the San Antonio Spurs. NFL Week 13 Sun Dec 6: Jacksonville Jaguars at Chicago Bears, Los Angeles Chargers at Tampa Bay Buccaneers, and Miami Dolphins at Denver Broncos",
+      "source": "Sportradar / USA Today",
       "date": "2026-12-01"
     }
   ],
@@ -118,7 +118,7 @@
     "2026-11-23"
   ],
   "toSchedule": [],
-  "updatedAt": "2026-12-01T15:56:27-05:00",
+  "updatedAt": "2026-12-02T07:00:24-05:00",
   "toScheduleGroups": [
     {
       "heading": "EXJ ROOT ROUGHS — READY DATES",
