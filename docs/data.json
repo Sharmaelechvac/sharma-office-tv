@@ -56,6 +56,12 @@
   ],
   "newBids": [
     {
+      "date": "2026-12-02",
+      "project": "Polk County-Willow Oak Fire Rescue Station: HVAC",
+      "from": "SEMCO Construction, Inc.",
+      "received": "Wed 7:18 AM"
+    },
+    {
       "date": "2026-12-01",
       "project": "Valvoline - Davenport: HVAC",
       "from": "Great Southern Constructors LLC",
@@ -102,12 +108,6 @@
       "project": "Valvoline Davenport: Electrical & HVAC",
       "from": "CCS Construction",
       "received": "Fri 9:25 AM"
-    },
-    {
-      "date": "2026-11-27",
-      "project": "2380 W 25 - Sanford, FL: Electrical & HVAC",
-      "from": "Sovanic, Inc.",
-      "received": "Fri 7:36 AM"
     }
   ],
   "tasks": [
@@ -118,7 +118,7 @@
     "2026-11-23"
   ],
   "toSchedule": [],
-  "updatedAt": "2026-12-02T07:00:24-05:00",
+  "updatedAt": "2026-12-02T07:24:57-05:00",
   "toScheduleGroups": [
     {
       "heading": "EXJ ROOT ROUGHS — READY DATES",
