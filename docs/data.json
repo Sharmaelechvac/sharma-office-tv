@@ -118,7 +118,7 @@
     "2026-11-23"
   ],
   "toSchedule": [],
-  "updatedAt": "2026-12-02T07:24:57-05:00",
+  "updatedAt": "2026-12-02T07:46:48-05:00",
   "toScheduleGroups": [
     {
       "heading": "EXJ ROOT ROUGHS — READY DATES",
@@ -138,62 +138,9 @@
       ]
     }
   ],
-  "mySchedule": [
-    {
-      "date": "2026-12-01",
-      "time": "9:00 AM",
-      "title": "Pickup wire",
-      "location": "5330 N Pine Hills Rd, Orlando, FL 32808",
-      "notes": "Drive ~30–55 min Tue traffic (FL-408 W, 22.8 mi) · leave 6117 Arbor Watch by ~8:05 AM."
-    },
-    {
-      "date": "2026-12-01",
-      "time": "11:30 AM",
-      "title": "Meeting — Tim Delhaye (Timed Construction)",
-      "location": "2250 Lucien Way, Maitland, FL 32751",
-      "notes": "Walk Suites 301 & 305 — pre-award walk of both suites."
-    },
-    {
-      "date": "2026-12-01",
-      "time": "2:00 PM",
-      "title": "Meet the engineer — Anthony (Tony) Amadio, PE Load Calcs — Antle (NOK Construction)",
-      "location": "3119 Colorado Ave, Orlando, FL",
-      "notes": "Mechanical engineer, PE Load Calcs — Antle addition load/energy/mech calcs. Electrical only."
-    }
-  ],
+  "mySchedule": [],
   "todayInspections": {
-    "date": "2026-12-01",
-    "entries": [
-      {
-        "time": "12:59 PM",
-        "title": "17385 SW 25th Cir, Ocala",
-        "type": "Rough Electrical — Electrical",
-        "number": "#274269-2026",
-        "inspector": "Anthony Prinzi",
-        "inspectorPhone": "(352) 816-0843",
-        "status": "Approved",
-        "notes": "Permit BLDR-26-09-23299 · EXJ Root · APPROVED — completed Tue Dec 1, 10:17 AM · Checklist General Comments Passed: Yes, comments blank · Marion Civic Access checked 10:46–10:50 AM today"
-      },
-      {
-        "time": "12:59 PM",
-        "title": "17385 SW 25th Cir, Ocala",
-        "type": "Rough Mechanical — HVAC",
-        "number": "#274270-2026",
-        "inspector": "Anthony Prinzi",
-        "inspectorPhone": "(352) 816-0843",
-        "status": "Approved",
-        "notes": "Permit BLDR-26-09-23299 · EXJ Root · APPROVED — completed Tue Dec 1, 10:17 AM · Checklist General Comments Passed: Yes, comments blank · Marion Civic Access checked 10:46–10:50 AM today"
-      },
-      {
-        "time": "1:01 PM",
-        "title": "212 Marion Oaks Golf Rd, Ocala",
-        "type": "Rough Electrical — Electrical",
-        "number": "#274273-2026",
-        "inspector": "James Calhoun",
-        "inspectorPhone": "Marion Building Safety (352) 438-2400",
-        "status": "Approved",
-        "notes": "Permit BLDR-26-09-23294 · EXJ Root · APPROVED — completed Tue Dec 1, 8:34 AM · Checklist General Comments Passed: Yes, comment: \"12/1/26\" · Marion Civic Access checked 10:46–10:50 AM today"
-      }
-    ]
+    "date": "2026-12-02",
+    "entries": []
   }
 }
