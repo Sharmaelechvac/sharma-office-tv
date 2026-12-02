@@ -57,6 +57,18 @@
   "newBids": [
     {
       "date": "2026-12-02",
+      "project": "Firestone - Palm Bay: HVAC",
+      "from": "Great Southern Constructors LLC",
+      "received": "Wed 10:41 AM"
+    },
+    {
+      "date": "2026-12-02",
+      "project": "Firestone - Palm Bay: Electrical",
+      "from": "Great Southern Constructors LLC",
+      "received": "Wed 10:39 AM"
+    },
+    {
+      "date": "2026-12-02",
       "project": "Polk County-Willow Oak Fire Rescue Station: HVAC",
       "from": "SEMCO Construction, Inc.",
       "received": "Wed 7:18 AM"
@@ -96,18 +108,6 @@
       "project": "Stoke Space PPF - Final Bid",
       "from": "Coastal Reconstruction Group",
       "received": "Mon 11:35 AM"
-    },
-    {
-      "date": "2026-11-30",
-      "project": "AYR Wellness - Riverview FL",
-      "from": "Marco Contractors, Inc.",
-      "received": "Mon 9:35 AM"
-    },
-    {
-      "date": "2026-11-27",
-      "project": "Valvoline Davenport: Electrical & HVAC",
-      "from": "CCS Construction",
-      "received": "Fri 9:25 AM"
     }
   ],
   "tasks": [
@@ -118,7 +118,7 @@
     "2026-11-23"
   ],
   "toSchedule": [],
-  "updatedAt": "2026-12-02T07:46:48-05:00",
+  "updatedAt": "2026-12-02T11:24:54-05:00",
   "toScheduleGroups": [
     {
       "heading": "EXJ ROOT ROUGHS — READY DATES",
