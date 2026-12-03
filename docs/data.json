@@ -56,6 +56,18 @@
   ],
   "newBids": [
     {
+      "date": "2026-12-03",
+      "project": "Churches Chicken Interior Buildout: Electrical",
+      "from": "Great Southern Constructors LLC",
+      "received": "Thu 9:31 AM"
+    },
+    {
+      "date": "2026-12-03",
+      "project": "Churches Chicken Interior Buildout: HVAC",
+      "from": "Great Southern Constructors LLC",
+      "received": "Thu 9:31 AM"
+    },
+    {
       "date": "2026-12-02",
       "project": "Firestone - Palm Bay: HVAC",
       "from": "Great Southern Constructors LLC",
@@ -96,18 +108,6 @@
       "project": "Kathleen Imaging Center & Urgent Care: HVAC",
       "from": "Voss Construction Management, LLC",
       "received": "Mon 4:46 PM"
-    },
-    {
-      "date": "2026-11-30",
-      "project": "CenterWell Pharmacy (Lake Deaton) - The Villages, FL: HVAC",
-      "from": "Provost Construction",
-      "received": "Mon 4:08 PM"
-    },
-    {
-      "date": "2026-11-30",
-      "project": "Stoke Space PPF - Final Bid",
-      "from": "Coastal Reconstruction Group",
-      "received": "Mon 11:35 AM"
     }
   ],
   "tasks": [
@@ -118,7 +118,7 @@
     "2026-11-23"
   ],
   "toSchedule": [],
-  "updatedAt": "2026-12-03T07:38:54-05:00",
+  "updatedAt": "2026-12-03T10:25:03-05:00",
   "toScheduleGroups": [
     {
       "heading": "EXJ ROOT ROUGHS \u2014 READY DATES",
