@@ -57,6 +57,12 @@
   "newBids": [
     {
       "date": "2026-12-03",
+      "project": "Suite 303 - 2250 Lucien Way - Progress Residential",
+      "from": "Timed Construction",
+      "received": "Thu 2:33 PM"
+    },
+    {
+      "date": "2026-12-03",
       "project": "Firestone - Palm Bay, FL: Electrical & HVAC",
       "from": "DeLauter Development",
       "received": "Thu 12:52 PM"
@@ -102,12 +108,6 @@
       "project": "Valvoline Kissimmee Copy: Electrical",
       "from": "Great Southern Constructors LLC",
       "received": "Tue 10:24 AM"
-    },
-    {
-      "date": "2026-12-01",
-      "project": "Trader Joe's - Orlando, FL - New Store: Electrical & HVAC",
-      "from": "Thomas Grace Construction",
-      "received": "Tue 10:05 AM"
     }
   ],
   "tasks": [
@@ -118,7 +118,7 @@
     "2026-11-23"
   ],
   "toSchedule": [],
-  "updatedAt": "2026-12-03T13:25:11-05:00",
+  "updatedAt": "2026-12-03T15:24:50-05:00",
   "toScheduleGroups": [
     {
       "heading": "EXJ ROOT ROUGHS \u2014 READY DATES",
