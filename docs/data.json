@@ -56,6 +56,12 @@
  ],
  "newBids": [
   {
+   "date": "2026-12-04",
+   "project": "Fire Station # 7 – Apparatus Storage: Electrical & HVAC",
+   "from": "GSB Construction & Development",
+   "received": "Fri 9:06 AM"
+  },
+  {
    "date": "2026-12-03",
    "project": "Suite 303 - 2250 Lucien Way - Progress Residential",
    "from": "Timed Construction",
@@ -102,12 +108,6 @@
    "project": "Valvoline - Davenport: HVAC",
    "from": "Great Southern Constructors LLC",
    "received": "Tue 10:25 AM"
-  },
-  {
-   "date": "2026-12-01",
-   "project": "Valvoline Kissimmee Copy: Electrical",
-   "from": "Great Southern Constructors LLC",
-   "received": "Tue 10:24 AM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-04T07:38:53-05:00",
+ "updatedAt": "2026-12-04T09:24:55-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
