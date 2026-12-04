@@ -1,146 +1,160 @@
 {
-  "ticker": [
-    "LIC. EC13013924 \u00b7 CAC1823596"
-  ],
-  "news": [
-    {
-      "headline": "Central Florida Fri Dec 4 \u2014 NWS Melbourne (2:20 AM discussion): patchy to dense fog NW of I-4 early, then scattered showers and isolated storms, rain chances 20-40%, a few stronger storms possible with frequent lightning, gusts 40-50 mph and heavy downpours of 1-3 inches; highs low to mid-80s near records, heat index low to mid-90s, lows low 70s; prolonged St. Johns River flooding continues, all east-central Florida points in Major Flood Stage",
-      "source": "NWS Melbourne via Plaincast",
-      "date": "2026-12-04"
-    },
-    {
-      "headline": "Florida new-home permits fell 7% in first half of 2026 \u2014 51,444 permits statewide per HBW Building Activity Trend Report; Central Florida fell 17% to 7,039, West Florida led with 12,489, while Northwest Florida rose 11% to 7,093 and Manatee County surged 39% to 3,179",
-      "source": "Real Estate News / HBW",
-      "date": "2026-12-04"
-    },
-    {
-      "headline": "S3 Capital lends $125M construction loan for 1600 Edgewater in Miami \u2014 Sabet Properties' 33-story, 282-apartment tower a block west of Biscayne Boulevard, construction underway since August, expected completion summer 2029, Commercial Observer reported Dec 3",
-      "source": "Commercial Observer",
-      "date": "2026-12-03"
-    },
-    {
-      "headline": "Florida Building Code 9th Edition (2026) takes effect Dec 31, 2026 \u2014 permit applications submitted on or after that date must comply; Miami-Dade online portal submissions after 4 p.m. Dec 30 fall under the 9th Edition, which is built on the 2024 International Codes and the 2023 National Electrical Code; complete applications filed before the cutoff generally stay under the 8th Edition",
-      "source": "Miami-Dade County / Florida Building Commission",
-      "date": "2026-12-03"
-    },
-    {
-      "headline": "New Florida law HB 399 requires manufactured homes be allowed anywhere single-family homes are allowed starting Jan 1 \u2014 Escambia County is drafting zoning updates to comply; the law also limits permit fees to actual review cost and requires specific reasons when a local government rejects a housing project, Pensacola News Journal reported Dec 4",
-      "source": "Pensacola News Journal",
-      "date": "2026-12-04"
-    },
-    {
-      "headline": "COMEX copper settles 0.52% higher at $5.6180/lb on Thu Dec 3 \u2014 front-month December copper gained 2.90 cents, Morningstar/Dow Jones reported at 1:50 PM ET; ScrapMonster weekly report Dec 4 put COMEX copper futures at $5.6747/lb on Dec 3, up 5.79% on the week",
-      "source": "Morningstar / Dow Jones",
-      "date": "2026-12-03"
-    },
-    {
-      "headline": "HVAC price increases for December 2026 in effect \u2014 13 manufacturers, most increases 3% to 8%, including Aspen Manufacturing 4-6% Dec 1, Mars Air 5% Dec 1, A. O. Smith 9.5% on water heaters Dec 7, and ICP up to 7.5% on residential equipment Dec 14; most thermostat wire decreases",
-      "source": "ACHR News",
-      "date": "2026-12-02"
-    },
-    {
-      "headline": "Trump signs BAAJA permitting overhaul into law Thu Dec 3 \u2014 the Bipartisan American Affordability and Jobs Act streamlines NEPA and Clean Water Act reviews, sets 2-year deadline for Environmental Impact Statements and 1-year for Environmental Assessments, and limits legal challenges to permitting decisions; House passed it 249-176, Senate 62-33",
-      "source": "White House / USA Today",
-      "date": "2026-12-03"
-    },
-    {
-      "headline": "Mortgage rates held at 7.21% \u2014 Freddie Mac: 30-year fixed averaged 7.21% in week ending Dec 3, unchanged for a second week, 15-year fixed eased to 6.50% from 6.54%; 10-year Treasury closed near 5.08% Dec 3; markets price about a 92% chance of a quarter-point Fed hike Dec 9 to 4.00%-4.25%",
-      "source": "Freddie Mac via The Apex Wire",
-      "date": "2026-12-03"
-    },
-    {
-      "headline": "Sports \u2014 NBA Thu Dec 3: Miami Heat beat Washington Wizards 125-121, erasing a 16-point deficit; Giannis Antetokounmpo 29 points, 13 rebounds. Orlando Magic next: Sun Dec 6 at Cleveland Cavaliers, 6:00 PM ET. NFL Week 13 Sun Dec 6: Jacksonville Jaguars at Chicago Bears 1:00 PM ET, Los Angeles Chargers at Tampa Bay Buccaneers 1:00 PM ET, Miami Dolphins at Denver Broncos 4:05 PM ET",
-      "source": "Reuters / AP / Sportradar",
-      "date": "2026-12-03"
-    }
-  ],
-  "newBids": [
-    {
-      "date": "2026-12-03",
-      "project": "Suite 303 - 2250 Lucien Way - Progress Residential",
-      "from": "Timed Construction",
-      "received": "Thu 2:33 PM"
-    },
-    {
-      "date": "2026-12-03",
-      "project": "Firestone - Palm Bay, FL: Electrical & HVAC",
-      "from": "DeLauter Development",
-      "received": "Thu 12:52 PM"
-    },
-    {
-      "date": "2026-12-03",
-      "project": "Churches Chicken Interior Buildout: Electrical",
-      "from": "Great Southern Constructors LLC",
-      "received": "Thu 9:31 AM"
-    },
-    {
-      "date": "2026-12-03",
-      "project": "Churches Chicken Interior Buildout: HVAC",
-      "from": "Great Southern Constructors LLC",
-      "received": "Thu 9:31 AM"
-    },
-    {
-      "date": "2026-12-02",
-      "project": "Firestone - Palm Bay: HVAC",
-      "from": "Great Southern Constructors LLC",
-      "received": "Wed 10:41 AM"
-    },
-    {
-      "date": "2026-12-02",
-      "project": "Firestone - Palm Bay: Electrical",
-      "from": "Great Southern Constructors LLC",
-      "received": "Wed 10:39 AM"
-    },
-    {
-      "date": "2026-12-02",
-      "project": "Polk County-Willow Oak Fire Rescue Station: HVAC",
-      "from": "SEMCO Construction, Inc.",
-      "received": "Wed 7:18 AM"
-    },
-    {
-      "date": "2026-12-01",
-      "project": "Valvoline - Davenport: HVAC",
-      "from": "Great Southern Constructors LLC",
-      "received": "Tue 10:25 AM"
-    },
-    {
-      "date": "2026-12-01",
-      "project": "Valvoline Kissimmee Copy: Electrical",
-      "from": "Great Southern Constructors LLC",
-      "received": "Tue 10:24 AM"
-    }
-  ],
-  "tasks": [
-    "2026-11-10",
-    "2026-11-11",
-    "2026-11-12",
-    "2026-11-16",
-    "2026-11-23"
-  ],
-  "toSchedule": [],
-  "updatedAt": "2026-12-04T07:00:41-05:00",
-  "toScheduleGroups": [
-    {
-      "heading": "EXJ ROOT ROUGHS \u2014 READY DATES",
-      "items": [
-        {
-          "title": "Tue 12/01/2026 \u2014 16321 SW 26th Terrace Rd \u2014 ROUGH ELECTRIC READY",
-          "detail": "EXJ Root \u00b7 ready date"
-        },
-        {
-          "title": "Wed 12/02/2026 \u2014 14065 SW 48th Ave \u2014 ROUGH MECHANICAL (HVAC) READY",
-          "detail": "EXJ Root \u00b7 ready date"
-        },
-        {
-          "title": "Thu 12/03/2026 \u2014 14065 SW 48th Ave \u2014 ROUGH ELECTRIC READY",
-          "detail": "EXJ Root \u00b7 ready date"
-        }
-      ]
-    }
-  ],
-  "mySchedule": [],
-  "todayInspections": {
-    "date": "2026-12-03",
-    "entries": []
+ "ticker": [
+  "LIC. EC13013924 · CAC1823596"
+ ],
+ "news": [
+  {
+   "headline": "Central Florida Fri Dec 4 — NWS Melbourne (2:20 AM discussion): patchy to dense fog NW of I-4 early, then scattered showers and isolated storms, rain chances 20-40%, a few stronger storms possible with frequent lightning, gusts 40-50 mph and heavy downpours of 1-3 inches; highs low to mid-80s near records, heat index low to mid-90s, lows low 70s; prolonged St. Johns River flooding continues, all east-central Florida points in Major Flood Stage",
+   "source": "NWS Melbourne via Plaincast",
+   "date": "2026-12-04"
+  },
+  {
+   "headline": "Florida new-home permits fell 7% in first half of 2026 — 51,444 permits statewide per HBW Building Activity Trend Report; Central Florida fell 17% to 7,039, West Florida led with 12,489, while Northwest Florida rose 11% to 7,093 and Manatee County surged 39% to 3,179",
+   "source": "Real Estate News / HBW",
+   "date": "2026-12-04"
+  },
+  {
+   "headline": "S3 Capital lends $125M construction loan for 1600 Edgewater in Miami — Sabet Properties' 33-story, 282-apartment tower a block west of Biscayne Boulevard, construction underway since August, expected completion summer 2029, Commercial Observer reported Dec 3",
+   "source": "Commercial Observer",
+   "date": "2026-12-03"
+  },
+  {
+   "headline": "Florida Building Code 9th Edition (2026) takes effect Dec 31, 2026 — permit applications submitted on or after that date must comply; Miami-Dade online portal submissions after 4 p.m. Dec 30 fall under the 9th Edition, which is built on the 2024 International Codes and the 2023 National Electrical Code; complete applications filed before the cutoff generally stay under the 8th Edition",
+   "source": "Miami-Dade County / Florida Building Commission",
+   "date": "2026-12-03"
+  },
+  {
+   "headline": "New Florida law HB 399 requires manufactured homes be allowed anywhere single-family homes are allowed starting Jan 1 — Escambia County is drafting zoning updates to comply; the law also limits permit fees to actual review cost and requires specific reasons when a local government rejects a housing project, Pensacola News Journal reported Dec 4",
+   "source": "Pensacola News Journal",
+   "date": "2026-12-04"
+  },
+  {
+   "headline": "COMEX copper settles 0.52% higher at $5.6180/lb on Thu Dec 3 — front-month December copper gained 2.90 cents, Morningstar/Dow Jones reported at 1:50 PM ET; ScrapMonster weekly report Dec 4 put COMEX copper futures at $5.6747/lb on Dec 3, up 5.79% on the week",
+   "source": "Morningstar / Dow Jones",
+   "date": "2026-12-03"
+  },
+  {
+   "headline": "HVAC price increases for December 2026 in effect — 13 manufacturers, most increases 3% to 8%, including Aspen Manufacturing 4-6% Dec 1, Mars Air 5% Dec 1, A. O. Smith 9.5% on water heaters Dec 7, and ICP up to 7.5% on residential equipment Dec 14; most thermostat wire decreases",
+   "source": "ACHR News",
+   "date": "2026-12-02"
+  },
+  {
+   "headline": "Trump signs BAAJA permitting overhaul into law Thu Dec 3 — the Bipartisan American Affordability and Jobs Act streamlines NEPA and Clean Water Act reviews, sets 2-year deadline for Environmental Impact Statements and 1-year for Environmental Assessments, and limits legal challenges to permitting decisions; House passed it 249-176, Senate 62-33",
+   "source": "White House / USA Today",
+   "date": "2026-12-03"
+  },
+  {
+   "headline": "Mortgage rates held at 7.21% — Freddie Mac: 30-year fixed averaged 7.21% in week ending Dec 3, unchanged for a second week, 15-year fixed eased to 6.50% from 6.54%; 10-year Treasury closed near 5.08% Dec 3; markets price about a 92% chance of a quarter-point Fed hike Dec 9 to 4.00%-4.25%",
+   "source": "Freddie Mac via The Apex Wire",
+   "date": "2026-12-03"
+  },
+  {
+   "headline": "Sports — NBA Thu Dec 3: Miami Heat beat Washington Wizards 125-121, erasing a 16-point deficit; Giannis Antetokounmpo 29 points, 13 rebounds. Orlando Magic next: Sun Dec 6 at Cleveland Cavaliers, 6:00 PM ET. NFL Week 13 Sun Dec 6: Jacksonville Jaguars at Chicago Bears 1:00 PM ET, Los Angeles Chargers at Tampa Bay Buccaneers 1:00 PM ET, Miami Dolphins at Denver Broncos 4:05 PM ET",
+   "source": "Reuters / AP / Sportradar",
+   "date": "2026-12-03"
   }
+ ],
+ "newBids": [
+  {
+   "date": "2026-12-03",
+   "project": "Suite 303 - 2250 Lucien Way - Progress Residential",
+   "from": "Timed Construction",
+   "received": "Thu 2:33 PM"
+  },
+  {
+   "date": "2026-12-03",
+   "project": "Firestone - Palm Bay, FL: Electrical & HVAC",
+   "from": "DeLauter Development",
+   "received": "Thu 12:52 PM"
+  },
+  {
+   "date": "2026-12-03",
+   "project": "Churches Chicken Interior Buildout: Electrical",
+   "from": "Great Southern Constructors LLC",
+   "received": "Thu 9:31 AM"
+  },
+  {
+   "date": "2026-12-03",
+   "project": "Churches Chicken Interior Buildout: HVAC",
+   "from": "Great Southern Constructors LLC",
+   "received": "Thu 9:31 AM"
+  },
+  {
+   "date": "2026-12-02",
+   "project": "Firestone - Palm Bay: HVAC",
+   "from": "Great Southern Constructors LLC",
+   "received": "Wed 10:41 AM"
+  },
+  {
+   "date": "2026-12-02",
+   "project": "Firestone - Palm Bay: Electrical",
+   "from": "Great Southern Constructors LLC",
+   "received": "Wed 10:39 AM"
+  },
+  {
+   "date": "2026-12-02",
+   "project": "Polk County-Willow Oak Fire Rescue Station: HVAC",
+   "from": "SEMCO Construction, Inc.",
+   "received": "Wed 7:18 AM"
+  },
+  {
+   "date": "2026-12-01",
+   "project": "Valvoline - Davenport: HVAC",
+   "from": "Great Southern Constructors LLC",
+   "received": "Tue 10:25 AM"
+  },
+  {
+   "date": "2026-12-01",
+   "project": "Valvoline Kissimmee Copy: Electrical",
+   "from": "Great Southern Constructors LLC",
+   "received": "Tue 10:24 AM"
+  }
+ ],
+ "tasks": [
+  "2026-11-10",
+  "2026-11-11",
+  "2026-11-12",
+  "2026-11-16",
+  "2026-11-23"
+ ],
+ "toSchedule": [],
+ "updatedAt": "2026-12-04T07:38:53-05:00",
+ "toScheduleGroups": [
+  {
+   "heading": "EXJ ROOT ROUGHS — READY DATES",
+   "items": [
+    {
+     "title": "Tue 12/01/2026 — 16321 SW 26th Terrace Rd — ROUGH ELECTRIC READY",
+     "detail": "EXJ Root · ready date"
+    },
+    {
+     "title": "Wed 12/02/2026 — 14065 SW 48th Ave — ROUGH MECHANICAL (HVAC) READY",
+     "detail": "EXJ Root · ready date"
+    },
+    {
+     "title": "Thu 12/03/2026 — 14065 SW 48th Ave — ROUGH ELECTRIC READY",
+     "detail": "EXJ Root · ready date"
+    }
+   ]
+  }
+ ],
+ "mySchedule": [
+  {
+   "date": "2026-12-04",
+   "time": "11:30 AM",
+   "title": "Walk at Lucien with Sunny",
+   "location": "2250 Lucien Way, Maitland, FL 32751",
+   "notes": "Walk the Timed Construction suites (301 & 305) — same site as the Dec 1 walk with Tim Delhaye. Sunny accompanies Sanjay."
+  },
+  {
+   "date": "2026-12-10",
+   "time": "8:30 AM",
+   "title": "SANJAY - VENTURE NETWORKING MEETING",
+   "location": "100 E Pine St, Orlando, Florida, United States"
+  }
+ ],
+ "todayInspections": {
+  "date": "2026-12-04",
+  "entries": []
+ }
 }
