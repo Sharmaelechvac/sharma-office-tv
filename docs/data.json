@@ -57,6 +57,18 @@
  "newBids": [
   {
    "date": "2026-12-04",
+   "project": "Firestone Complete Auto Care | Palm Bay, FL: Electrical",
+   "from": "Schaefer General Contracting Service",
+   "received": "Fri 2:03 PM"
+  },
+  {
+   "date": "2026-12-04",
+   "project": "Firestone Complete Auto Care | Palm Bay, FL: HVAC",
+   "from": "Schaefer General Contracting Service",
+   "received": "Fri 2:02 PM"
+  },
+  {
+   "date": "2026-12-04",
    "project": "WM Melbourne #3538-243",
    "from": "Case Contracting",
    "received": "Fri 9:50 AM"
@@ -96,18 +108,6 @@
    "project": "Firestone - Palm Bay: HVAC",
    "from": "Great Southern Constructors LLC",
    "received": "Wed 10:41 AM"
-  },
-  {
-   "date": "2026-12-02",
-   "project": "Firestone - Palm Bay: Electrical",
-   "from": "Great Southern Constructors LLC",
-   "received": "Wed 10:39 AM"
-  },
-  {
-   "date": "2026-12-02",
-   "project": "Polk County-Willow Oak Fire Rescue Station: HVAC",
-   "from": "SEMCO Construction, Inc.",
-   "received": "Wed 7:18 AM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-04T12:00:03-05:00",
+ "updatedAt": "2026-12-04T14:24:59-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
