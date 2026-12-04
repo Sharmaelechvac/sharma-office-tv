@@ -4,27 +4,32 @@
   ],
   "news": [
     {
-      "headline": "Central Florida Thu Dec 3 afternoon \u2014 Melbourne 80\u00b0F and fair with a River Flood Warning in effect; tonight cloudy, low 72\u00b0F, rain chance 20%; Friday mostly cloudy, high 82\u00b0F, rain 20%; Saturday PM thunderstorms, rain 50%",
-      "source": "Weather.com",
-      "date": "2026-12-03"
+      "headline": "Central Florida Fri Dec 4 \u2014 NWS Melbourne (2:20 AM discussion): patchy to dense fog NW of I-4 early, then scattered showers and isolated storms, rain chances 20-40%, a few stronger storms possible with frequent lightning, gusts 40-50 mph and heavy downpours of 1-3 inches; highs low to mid-80s near records, heat index low to mid-90s, lows low 70s; prolonged St. Johns River flooding continues, all east-central Florida points in Major Flood Stage",
+      "source": "NWS Melbourne via Plaincast",
+      "date": "2026-12-04"
     },
     {
-      "headline": "S3 Capital lends $125M construction loan for 1600 Edgewater in Miami \u2014 Sabet Properties' 33-story, 282-apartment tower a block west of Biscayne Boulevard, construction underway since August, Commercial Observer reported Dec 3",
+      "headline": "Florida new-home permits fell 7% in first half of 2026 \u2014 51,444 permits statewide per HBW Building Activity Trend Report; Central Florida fell 17% to 7,039, West Florida led with 12,489, while Northwest Florida rose 11% to 7,093 and Manatee County surged 39% to 3,179",
+      "source": "Real Estate News / HBW",
+      "date": "2026-12-04"
+    },
+    {
+      "headline": "S3 Capital lends $125M construction loan for 1600 Edgewater in Miami \u2014 Sabet Properties' 33-story, 282-apartment tower a block west of Biscayne Boulevard, construction underway since August, expected completion summer 2029, Commercial Observer reported Dec 3",
       "source": "Commercial Observer",
       "date": "2026-12-03"
     },
     {
-      "headline": "Volusia County Council rejects DeLand-area subdivision and OKs Osteen homes \u2014 147-home Everly Park plan rejected 5-0, 76-unit Osteen townhouse project approved 3-2, amid flooding that has hit more than 1,700 homes and businesses",
-      "source": "Daytona Beach News-Journal",
+      "headline": "Florida Building Code 9th Edition (2026) takes effect Dec 31, 2026 \u2014 permit applications submitted on or after that date must comply; Miami-Dade online portal submissions after 4 p.m. Dec 30 fall under the 9th Edition, which is built on the 2024 International Codes and the 2023 National Electrical Code; complete applications filed before the cutoff generally stay under the 8th Edition",
+      "source": "Miami-Dade County / Florida Building Commission",
       "date": "2026-12-03"
     },
     {
-      "headline": "Florida Building Code 9th Edition glitch and errata changes detailed Dec 2 \u2014 Florida Building Commission approved the fixes Oct 13; ASTM Type 410 stainless steel added for coastal fasteners, glass guard safety factor of four removed, refrigerant shaft exception widened, HB 803 permit rules written into Chapter 1; nothing approved for Plumbing or Electrical",
-      "source": "Freedom Code Compliance",
-      "date": "2026-12-02"
+      "headline": "New Florida law HB 399 requires manufactured homes be allowed anywhere single-family homes are allowed starting Jan 1 \u2014 Escambia County is drafting zoning updates to comply; the law also limits permit fees to actual review cost and requires specific reasons when a local government rejects a housing project, Pensacola News Journal reported Dec 4",
+      "source": "Pensacola News Journal",
+      "date": "2026-12-04"
     },
     {
-      "headline": "COMEX copper settles 0.52% higher at $5.6180/lb on Thu Dec 3 \u2014 front-month December copper gained 2.90 cents, Morningstar/Dow Jones reported at 1:50 PM ET",
+      "headline": "COMEX copper settles 0.52% higher at $5.6180/lb on Thu Dec 3 \u2014 front-month December copper gained 2.90 cents, Morningstar/Dow Jones reported at 1:50 PM ET; ScrapMonster weekly report Dec 4 put COMEX copper futures at $5.6747/lb on Dec 3, up 5.79% on the week",
       "source": "Morningstar / Dow Jones",
       "date": "2026-12-03"
     },
@@ -34,23 +39,18 @@
       "date": "2026-12-02"
     },
     {
-      "headline": "Trump signs BAAJA permitting overhaul into law Thu Dec 3 at the Interior Department \u2014 the Bipartisan American Affordability and Jobs Act (H.R. 2347) streamlines NEPA and Clean Water Act reviews, caps the lawsuit window at 150 days after a permitting decision, and expands federal authority over interstate transmission; House passed it 249-176, Senate 62-33",
+      "headline": "Trump signs BAAJA permitting overhaul into law Thu Dec 3 \u2014 the Bipartisan American Affordability and Jobs Act streamlines NEPA and Clean Water Act reviews, sets 2-year deadline for Environmental Impact Statements and 1-year for Environmental Assessments, and limits legal challenges to permitting decisions; House passed it 249-176, Senate 62-33",
       "source": "White House / USA Today",
       "date": "2026-12-03"
     },
     {
-      "headline": "Dec. 9 Fed rate hike looks almost certain \u2014 a quarter-point hike would lift the target range to 4.00%-4.25%; futures traders put the odds at 100%, including about a 7% chance of a 50-basis-point hike, The Motley Fool reported Dec 3 at 12:47 PM EST",
-      "source": "The Motley Fool",
+      "headline": "Mortgage rates held at 7.21% \u2014 Freddie Mac: 30-year fixed averaged 7.21% in week ending Dec 3, unchanged for a second week, 15-year fixed eased to 6.50% from 6.54%; 10-year Treasury closed near 5.08% Dec 3; markets price about a 92% chance of a quarter-point Fed hike Dec 9 to 4.00%-4.25%",
+      "source": "Freddie Mac via The Apex Wire",
       "date": "2026-12-03"
     },
     {
-      "headline": "Florida mortgage rates Thu Dec 3, 11:05 AM ET \u2014 Florida average 30-year fixed APR held steady at 7.30%, with 15-year fixed APR 6.50% and 5-year ARM APR 6.94%",
-      "source": "NerdWallet",
-      "date": "2026-12-03"
-    },
-    {
-      "headline": "Sports \u2014 NBA Wed Dec 2: Orlando Magic beat the Dallas Mavericks 104-96. Tonight Thu Dec 3: Washington Wizards at Miami Heat, 7:30 PM ET. NFL Week 13 Sun Dec 6: Jacksonville Jaguars at Chicago Bears 1:00 PM ET, Los Angeles Chargers at Tampa Bay Buccaneers 1:00 PM ET, Miami Dolphins at Denver Broncos 4:05 PM ET",
-      "source": "StatSummit / Sports Illustrated",
+      "headline": "Sports \u2014 NBA Thu Dec 3: Miami Heat beat Washington Wizards 125-121, erasing a 16-point deficit; Giannis Antetokounmpo 29 points, 13 rebounds. Orlando Magic next: Sun Dec 6 at Cleveland Cavaliers, 6:00 PM ET. NFL Week 13 Sun Dec 6: Jacksonville Jaguars at Chicago Bears 1:00 PM ET, Los Angeles Chargers at Tampa Bay Buccaneers 1:00 PM ET, Miami Dolphins at Denver Broncos 4:05 PM ET",
+      "source": "Reuters / AP / Sportradar",
       "date": "2026-12-03"
     }
   ],
@@ -118,7 +118,7 @@
     "2026-11-23"
   ],
   "toSchedule": [],
-  "updatedAt": "2026-12-03T15:56:15-05:00",
+  "updatedAt": "2026-12-04T07:00:41-05:00",
   "toScheduleGroups": [
     {
       "heading": "EXJ ROOT ROUGHS \u2014 READY DATES",
