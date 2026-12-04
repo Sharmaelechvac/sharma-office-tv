@@ -57,6 +57,12 @@
  "newBids": [
   {
    "date": "2026-12-04",
+   "project": "WM Melbourne #3538-243",
+   "from": "Case Contracting",
+   "received": "Fri 9:50 AM"
+  },
+  {
+   "date": "2026-12-04",
    "project": "Fire Station # 7 – Apparatus Storage: Electrical & HVAC",
    "from": "GSB Construction & Development",
    "received": "Fri 9:06 AM"
@@ -102,12 +108,6 @@
    "project": "Polk County-Willow Oak Fire Rescue Station: HVAC",
    "from": "SEMCO Construction, Inc.",
    "received": "Wed 7:18 AM"
-  },
-  {
-   "date": "2026-12-01",
-   "project": "Valvoline - Davenport: HVAC",
-   "from": "Great Southern Constructors LLC",
-   "received": "Tue 10:25 AM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-04T09:24:55-05:00",
+ "updatedAt": "2026-12-04T10:25:15-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
