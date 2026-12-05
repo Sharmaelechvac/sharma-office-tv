@@ -4,8 +4,13 @@
  ],
  "news": [
   {
-   "headline": "Central Florida Fri Dec 4 — River Flood Warning remains in effect for the St. Johns River area; Melbourne was sunny at 80°F mid-afternoon with showers and scattered thunderstorms expected this evening, and Sanford was 83°F with thundershowers likely tonight",
-   "source": "Weather.com / NWS Melbourne alerts",
+   "headline": "Central Florida Sat Dec 5 — NWS Melbourne Special Weather Statement at 6:50 AM: patchy dense fog across portions of East Central Florida reducing visibility to a mile or less, expected to linger through 9 AM; prolonged river flooding continues along the St. Johns River with all points in Major Flood Stage, summer-like warmth continues with a high near 83°F and a 20 percent chance of showers",
+   "source": "NWS Melbourne",
+   "date": "2026-12-05"
+  },
+  {
+   "headline": "Integra nabs $61M construction loan to build townhomes in Boca Raton Dec 4 — Pinnacle Bank, doing business as Synovus Bank, supplied the financing for Villas on 5th, 120 townhomes across 22 three-story buildings plus a two-story clubhouse on an 8-acre site at 2600 Northwest Fifth Avenue; Integra broke ground late last month and is serving as its own general contractor",
+   "source": "Commercial Observer",
    "date": "2026-12-04"
   },
   {
@@ -14,14 +19,9 @@
    "date": "2026-12-04"
   },
   {
-   "headline": "South Florida new-construction listings Dec 4 — 4,425 new homes for sale across Palm Beach, Broward, Miami-Dade, Martin and St. Lucie counties from the live MLS feed, with a median asking price of $1.15M for single-family, $491K for townhouse/villa and $1.81M for condo; 123 came on the market in the last seven days",
-   "source": "XI Realty / BeachesMLS",
+   "headline": "Florida Building Code 9th Edition (2026) takes effect Dec 31, 2026 — the edition in effect on the permit application date governs the permit; Miami-Dade RER says applications and plans submitted on or after Dec 31 must comply with the new edition and portal submissions after 4 p.m. on Dec 30 will be subject to the 2026 edition, and HB 803 since July 1, 2026 lets some single-family work under $7,500 skip a permit by written request",
+   "source": "Miami-Dade County / Florida Building Commission",
    "date": "2026-12-04"
-  },
-  {
-   "headline": "Florida Building Code 9th Edition (2026) roof-permit changes ahead of the Dec 31, 2026 effective date — the code edition is set by the permit application filing/acceptance date, not the work date; hip and ridge shingles must be tested to UL 2375 at 110 mph and labeled or set with two roof cement spots per side, drip edge on asphalt shingle roofs must be fastened 4 inches on center statewide, underlayment must lap 6 inches over hips and ridges, and fasteners within 3,000 feet of a saltwater coastline must meet a new corrosion standard",
-   "source": "Hytz Roofing / Florida Building Commission",
-   "date": "2026-12-02"
   },
   {
    "headline": "COMEX copper ends the week higher Fri Dec 4 — front-month copper for December delivery gained 6.10 cents/lb, or 1.11%, to $5.5780 for the week, though it was down 4.00 cents, or 0.71%, on the day, Dow Jones Data Talk reported at 1:55 PM ET Dec 4",
@@ -29,13 +29,13 @@
    "date": "2026-12-04"
   },
   {
-   "headline": "HVAC price increases for December 2026 in effect — 13 manufacturers, most increases 3% to 8%, including Aspen Manufacturing 4-6% Dec 1, Mars Air 5% Dec 1, Seal-Tite and Southwark 8% Dec 1, A. O. Smith 9.5% on water heaters Dec 7, and ICP up to 7.5% on residential equipment Dec 14; most thermostat wire decreases",
+   "headline": "HVAC price increases for December 2026 in effect — ACHR News listed 13 manufacturers, most increases 3% to 8%, including Aspen Manufacturing 4-6% Dec 1, Mars Air 5% Dec 1, Seal-Tite and Southwark 8% Dec 1, A. O. Smith 9.5% on water heaters Dec 7, ICP up to 7.5% on residential equipment Dec 14 and Wilo 7.5% on pumps Dec 15; most thermostat wire decreases",
    "source": "ACHR News",
    "date": "2026-12-02"
   },
   {
    "headline": "Trump signs BAAJA permitting overhaul into law Thu Dec 3 — the Bipartisan American Affordability and Jobs Act streamlines NEPA and Clean Water Act reviews, sets a 2-year deadline for Environmental Impact Statements and 1-year for Environmental Assessments, and sets a 150-day deadline for legal challenges after a permitting decision; House passed it 249-176, Senate 62-33",
-   "source": "White House / JD Supra / CFR",
+   "source": "White House / JD Supra",
    "date": "2026-12-03"
   },
   {
@@ -44,14 +44,14 @@
    "date": "2026-12-04"
   },
   {
-   "headline": "Mortgage rates held at 7.21% — Freddie Mac: 30-year fixed averaged 7.21% in the week ending Dec 3, unchanged for a second week, 15-year fixed eased to 6.50% from 6.54%; the 10-year Treasury was about 5.10% Dec 3, and initial jobless claims fell to 181,000 in the week ended Nov 28, the lowest since May 1969",
-   "source": "Freddie Mac / AP via Labor Department",
-   "date": "2026-12-03"
+   "headline": "Mortgage rates weekly recap for Nov 30–Dec 4 — daily 30-year fixed benchmark stood at 7.27% in the Dec 3 observation, up 15 basis points from 7.12% on Nov 25, while Freddie Mac's weekly survey held at 7.21% with the 15-year at 6.50%; the 10-year Treasury closed at 5.08% on Dec 3, and the Fed's final 2026 meeting is Dec 8-9 with a quarter-point hike to 4.00%-4.25% expected",
+   "source": "MortgageDaily / Freddie Mac",
+   "date": "2026-12-05"
   },
   {
-   "headline": "Sports — NBA: Orlando Magic beat Dallas Mavericks 104-96; Miami Heat beat Washington Wizards 125-121 Thu Dec 3, erasing a 16-point deficit (Giannis Antetokounmpo 29 points, 13 rebounds; Klay Thompson passed Ray Allen for 3rd all-time in threes at 2,974). Magic next: Sun Dec 6 at Cleveland, 6:00 PM ET. NFL Sun Dec 6: Jacksonville Jaguars at Chicago Bears 1:00 PM ET, Los Angeles Chargers at Tampa Bay Buccaneers 1:00 PM ET, Miami Dolphins at Denver Broncos 4:05 PM ET",
-   "source": "AP / Sportradar / Sports Illustrated",
-   "date": "2026-12-03"
+   "headline": "Sports — NBA: Miami Heat beat Washington Wizards 125-121 Thu Dec 3, erasing a 16-point deficit (Giannis Antetokounmpo 29 points, 13 rebounds); Orlando Magic beat Dallas Mavericks 104-96 Wed Dec 2 (Franz Wagner 26 points, 12 rebounds). Magic next: Sun Dec 6 at Cleveland, 6:00 PM ET; Heat next: Mon Dec 7 at Indiana, 7:00 PM ET. NFL Sun Dec 6: Jacksonville Jaguars at Chicago Bears 1:00 PM ET, Los Angeles Chargers at Tampa Bay Buccaneers 1:00 PM ET, Miami Dolphins at Denver Broncos 4:05 PM ET",
+   "source": "Field Level Media / Sports Illustrated / Sportradar",
+   "date": "2026-12-04"
   }
  ],
  "newBids": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-04T15:56:58-05:00",
+ "updatedAt": "2026-12-05T07:00:25-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
