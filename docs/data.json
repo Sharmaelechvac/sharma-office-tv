@@ -4,33 +4,33 @@
  ],
  "news": [
   {
-   "headline": "Central Florida Sun Dec 6 morning — NWS Melbourne River Flood Warning remains in effect and Dense Fog Advisory until 10:00 AM ET; Melbourne at 7 AM mist 70°F, humidity 99%, calm wind, then mostly sunny with high 82°F and SE wind to 11 mph; St. Johns River near Cocoa was 17.6 ft at 8:15 PM Fri Dec 4 in Major Flood Stage, forecast to decline slowly toward Moderate Flood Stage late next week",
-   "source": "NWS Melbourne / Weather.com",
+   "headline": "Central Florida midday Sun Dec 6 — NWS Melbourne River Flood Warnings remain in effect until further notice for the St. Johns River: near Cocoa 17.6 ft at 7:15 PM Sat (forecast to decline slowly to about 17.1 ft late next week), near DeLand 6.5 ft at 9:30 AM Sun after a record 6.51 ft crest on Dec 2, near Sanford 9.1 ft at 9:30 AM Sun after a record 9.24 ft crest on Dec 1, and near Astor 4.2 ft Sat evening — all in Major Flood Stage; Melbourne at midday sunny 82°F, feels 88°F, humidity 72%, SE wind 11 mph gusting 19 mph, high 83°F",
+   "source": "NWS Melbourne / Brevard Sun / Weather.com",
    "date": "2026-12-06"
   },
   {
-   "headline": "Tampa passes 10,000-home affordable housing goal in Dec 5 reporting — city count is 10,770 units planned, underway or completed, with 3,100 move-in ready, 1,600 under construction and about 6,000 planned, per Bay News 9; the city says it has invested over $100 million in housing, including repairs that help residents stay put",
-   "source": "The Cooldown / Bay News 9",
-   "date": "2026-12-05"
-  },
-  {
-   "headline": "85-unit Towns at Trelago planned for Maitland Dec 5 — an 85-unit luxury townhome development at 601 Trelago Way in Maitland, Central Florida, is planned for a 2027 groundbreaking, with construction slated to start next summer",
+   "headline": "12-story mixed-use development with 339 apartments proposed Dec 6 at 12350 Biscayne Boulevard in North Miami — plans submitted by Related Group and IMC Equity Group through RD IMC Biscayne LLC would yield 339 residential units, 27,000 square feet of ground-floor retail and 628 parking spaces on part of the former Johnson & Wales University campus",
    "source": "Florida YIMBY",
-   "date": "2026-12-05"
-  },
-  {
-   "headline": "Manatee County permit pulse week ending Dec 6 — 671 building permits recorded in the trailing 7 days with $53,274,385 in declared construction value, permit count up 59.4% vs the prior 7 days; top contractors were Lennar Homes with 26 permits ($5,117,000), D. R. Horton with 14 ($2,220,000) and M/I Homes with 12 ($2,115,170), and residential was 155 permits (23.1%)",
-   "source": "PermitGrab",
    "date": "2026-12-06"
   },
   {
-   "headline": "Florida Building Code 9th Edition (2026) takes effect Dec 31, 2026 — the edition in effect on the permit application date governs the permit; product approvals are listed by code edition, and a Dec 2 check of 19 Florida approval numbers read from published jobs found 14 with no 2026 listing yet, so verify approvals carry into the 9th Edition before filing; Miami-Dade portal submissions after 4 p.m. on Dec 30 fall under the new edition",
-   "source": "Florida Building Commission / WindowForLife",
+   "headline": "Zillow 2027 housing forecast reported Dec 5 — existing-home sales projected to slide 5.4% to roughly 3.5 million, the slowest pace since 2011, with national home values up 1.3% and the typical mortgage payment staying higher in 2027 than in 2026 through the prime spring shopping season, peaking in February at $215 more per month",
+   "source": "TheStreet / Zillow",
+   "date": "2026-12-05"
+  },
+  {
+   "headline": "Florida Building Code filing cutoffs by department, read Dec 2 — the 9th Edition (2026) applies to applications received on or after Dec 31, 2026 under F.S. 553.73(7)(d), but departments set their own Dec 30 cutoffs: St. Cloud at 3 p.m., Miami-Dade, Doral and the City of Seminole at 4 p.m. for portal filings, and Palm Coast at 5 p.m.; the City of Miami requires full Plan Acceptance by Dec 30, not just a submittal",
+   "source": "Freedom Code Compliance",
    "date": "2026-12-02"
   },
   {
-   "headline": "Copper — COMEX copper closed at $5.58/lb on Thu Dec 4, down 0.71% vs the prior session, after $5.62 on Dec 3, $5.59 on Dec 2 and $5.50 on Dec 1; ScrapMonster on Dec 4 said clean copper gained 5 cents/lb on Dec 3, extending its December recovery to 16 cents/lb, while remaining 75 cents/lb below its October-end benchmark",
-   "source": "Price Cloud / Yahoo Finance / ScrapMonster",
+   "headline": "HB 803 permit changes in effect since July 1, 2026, recapped Dec 1 — some single-family work under $7,500 can skip a permit by written request, single-family permits last 1 year or until the next code edition, whichever is later, some listed permits under $15,000 for existing single-family homes get a 5-business-day decision, and subcontractors and suppliers must be paid within 45 days; the 9th Edition also moves Florida to the 2023 NEC",
+   "source": "Florida Building Commission / Dec 1 contractor guide",
+   "date": "2026-12-01"
+  },
+  {
+   "headline": "Copper — COMEX front-month copper ended the week at $5.5780/lb on Fri Dec 4, down 4.00 cents or 0.71% that day but up 1.11% for the week; markets are closed for the weekend, so the Friday settlement is the latest settled close",
+   "source": "Morningstar / Dow Jones Data Talk",
    "date": "2026-12-04"
   },
   {
@@ -39,18 +39,18 @@
    "date": "2026-12-02"
   },
   {
-   "headline": "Fed hike seen as near-certain for the Dec 8-9 meeting on Sun Dec 6 — markets price a 100% chance of a hike, with 95.6% odds of a 25-basis-point rise to 4.00%-4.25% from 3.75%-4.00%; the Fed's preferred PCE inflation gauge was 3.8% in October, well above its 2.0% target, and Chair Kevin Warsh's press conference and updated projections are due Dec 9 at 2:00 PM ET",
-   "source": "WSNext / Motley Fool / CME FedWatch",
+   "headline": "Fed hike seen as near-certain for the Dec 8-9 meeting on Sun Dec 6 — CME FedWatch on Sun morning priced a 100% chance of a hike, with 95.6% odds of a 25-basis-point rise to 4.00%-4.25% from 3.75%-4.00% and 4.4% on a 50-point move; the Fed's preferred PCE inflation gauge was 3.8% in October, above its 2.0% target, the 10-year Treasury closed Fri at about 5.02%, and Chair Kevin Warsh's press conference and updated projections are due Dec 9 at 2:00 PM ET",
+   "source": "WSNext / CME FedWatch",
    "date": "2026-12-06"
   },
   {
-   "headline": "Construction job openings fell to 259,000 in October from 310,000 in September, the BLS JOLTS release on Dec 1 said, while construction hires rose to 378,000 and separations to 389,000; total U.S. job openings were little changed at 7.7 million in October",
-   "source": "BLS JOLTS",
-   "date": "2026-12-01"
+   "headline": "Mortgage rates weekly recap to Dec 5 — Freddie Mac's Dec 3 survey put the 30-year fixed at 7.21%, unchanged from the week before and up from 6.19% a year earlier, with the 15-year at 6.50%; the daily Optimal Blue benchmark stood at 7.27% in the Dec 3 observation, up 15 basis points from 7.12% on Nov 25",
+   "source": "Freddie Mac / MortgageDaily",
+   "date": "2026-12-05"
   },
   {
-   "headline": "Sports Sun Dec 6 — NBA: Orlando Magic (10-10) at Cleveland Cavaliers (10-12) today at 6:00 PM ET at Rocket Arena; the Magic last beat Dallas 104-96 on Dec 2. Miami Heat last beat Washington 125-121 on Thu Dec 3; Heat next Mon Dec 7 at Indiana. NFL today: Jacksonville Jaguars (8-3) at Chicago Bears (9-2) 1:00 PM ET, Los Angeles Chargers at Tampa Bay Buccaneers (3-8) 1:00 PM ET, Miami Dolphins (1-10) at Denver Broncos (8-3) 4:05 PM ET",
-   "source": "Sportradar / Fox Sports / Sports Illustrated",
+   "headline": "Sports Sun Dec 6 — NBA: Orlando Magic (10-10, won 3 straight, last beat Dallas 104-96 on Dec 2) at Cleveland Cavaliers (10-12) today at 6:00 PM ET at Rocket Arena, with Paolo Banchero out for Orlando and Evan Mobley out for Cleveland; Miami Heat last beat Washington 125-121 on Thu Dec 3, Heat next Mon Dec 7 at Indiana. NFL today: Jacksonville Jaguars (8-3) at Chicago Bears (9-2) 1:00 PM ET, Los Angeles Chargers (1-10) at Tampa Bay Buccaneers (3-8) 1:00 PM ET, Miami Dolphins (1-10) at Denver Broncos (8-3) 4:05 PM ET",
+   "source": "Sports Illustrated / Yardbarker / SportsTalkFlorida / Fox Sports",
    "date": "2026-12-06"
   }
  ],
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-06T07:39:00-05:00",
+ "updatedAt": "2026-12-06T12:00:37-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
