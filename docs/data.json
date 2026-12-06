@@ -4,32 +4,27 @@
  ],
  "news": [
   {
-   "headline": "Central Florida midday Sun Dec 6 — NWS Melbourne River Flood Warnings remain in effect until further notice for the St. Johns River: near Cocoa 17.6 ft at 7:15 PM Sat (forecast to decline slowly to about 17.1 ft late next week), near DeLand 6.5 ft at 9:30 AM Sun after a record 6.51 ft crest on Dec 2, near Sanford 9.1 ft at 9:30 AM Sun after a record 9.24 ft crest on Dec 1, and near Astor 4.2 ft Sat evening — all in Major Flood Stage; Melbourne at midday sunny 82°F, feels 88°F, humidity 72%, SE wind 11 mph gusting 19 mph, high 83°F",
-   "source": "NWS Melbourne / Brevard Sun / Weather.com",
+   "headline": "Central Florida late afternoon Sun Dec 6 — NWS Melbourne River Flood Warnings remain in effect until further notice for the St. Johns River in Major Flood Stage: near Sanford 9.2 ft at 7:30 PM Fri (record crest 9.24 ft on Dec 1; forecast to decline very slowly, weeks to months before dropping below Major Flood Stage) and Above Lake Harney near Geneva 12.5 ft at 7:30 PM Fri, with water covering SR-46 near Jungle and Prevatt Roads; Melbourne at 4:00 PM sunny 80°F, feels 87°F, humidity 81%, SE wind 12 mph gusting 20 mph, Mon high 85°F",
+   "source": "NWS Melbourne / Weather.com",
    "date": "2026-12-06"
   },
   {
-   "headline": "12-story mixed-use development with 339 apartments proposed Dec 6 at 12350 Biscayne Boulevard in North Miami — plans submitted by Related Group and IMC Equity Group through RD IMC Biscayne LLC would yield 339 residential units, 27,000 square feet of ground-floor retail and 628 parking spaces on part of the former Johnson & Wales University campus",
+   "headline": "The Sound Apartments opens in West Palm Beach — Woodfield Development and Flagler Realty & Development announced Dec 5 the opening of the 8-story mixed-use development at 8111 South Dixie Highway in the city's South End; separately, Ocean Bank provided a $45 million loan for the Park Central Hotel at 640 Ocean Drive in Miami Beach, reported Dec 6",
    "source": "Florida YIMBY",
-   "date": "2026-12-06"
-  },
-  {
-   "headline": "Zillow 2027 housing forecast reported Dec 5 — existing-home sales projected to slide 5.4% to roughly 3.5 million, the slowest pace since 2011, with national home values up 1.3% and the typical mortgage payment staying higher in 2027 than in 2026 through the prime spring shopping season, peaking in February at $215 more per month",
-   "source": "TheStreet / Zillow",
    "date": "2026-12-05"
   },
   {
-   "headline": "Florida Building Code filing cutoffs by department, read Dec 2 — the 9th Edition (2026) applies to applications received on or after Dec 31, 2026 under F.S. 553.73(7)(d), but departments set their own Dec 30 cutoffs: St. Cloud at 3 p.m., Miami-Dade, Doral and the City of Seminole at 4 p.m. for portal filings, and Palm Coast at 5 p.m.; the City of Miami requires full Plan Acceptance by Dec 30, not just a submittal",
-   "source": "Freedom Code Compliance",
+   "headline": "Central Florida new-construction scan, data as of Dec 2 — 31 builders tracked with 1,453 quick move-in homes listed this week at a $422K median asking price and 365 price cuts observed in the last 30 days; D.R. Horton listed the most ready homes at 260 (median $390K, 141 cuts), followed by Lennar at 148 and Dream Finders Homes at 126",
+   "source": "JodiSellsFlorida builder tracker",
    "date": "2026-12-02"
   },
   {
-   "headline": "HB 803 permit changes in effect since July 1, 2026, recapped Dec 1 — some single-family work under $7,500 can skip a permit by written request, single-family permits last 1 year or until the next code edition, whichever is later, some listed permits under $15,000 for existing single-family homes get a 5-business-day decision, and subcontractors and suppliers must be paid within 45 days; the 9th Edition also moves Florida to the 2023 NEC",
-   "source": "Florida Building Commission / Dec 1 contractor guide",
-   "date": "2026-12-01"
+   "headline": "Florida Building Code 9th Edition (2026) roof and permit changes ahead of the Dec 31 effective date — the code edition is set by the permit application date: Tampa requires plans submitted and the application accepted by Dec 31, 2026 to stay under the 8th Edition, and Miami-Dade portal submissions after 4 p.m. on Dec 30 fall under the 9th Edition; new roof rules include hip and ridge shingles tested to UL 2375 at 110 mph or set with two roof cement spots per side, drip edge fastened 4 inches on center, and underlayment lapping 6 inches over hips and ridges, with ASCE 7-22 wind provisions carrying over",
+   "source": "Hytz Roofing / City of Tampa / Miami-Dade RER",
+   "date": "2026-12-02"
   },
   {
-   "headline": "Copper — COMEX front-month copper ended the week at $5.5780/lb on Fri Dec 4, down 4.00 cents or 0.71% that day but up 1.11% for the week; markets are closed for the weekend, so the Friday settlement is the latest settled close",
+   "headline": "Copper — COMEX front-month copper ended the week at $5.5780/lb on Fri Dec 4, down 4.00 cents or 0.71% that day but up 1.11% for the week; markets are closed for the weekend, so the Friday settlement remains the latest settled close",
    "source": "Morningstar / Dow Jones Data Talk",
    "date": "2026-12-04"
   },
@@ -39,9 +34,14 @@
    "date": "2026-12-02"
   },
   {
-   "headline": "Fed hike seen as near-certain for the Dec 8-9 meeting on Sun Dec 6 — CME FedWatch on Sun morning priced a 100% chance of a hike, with 95.6% odds of a 25-basis-point rise to 4.00%-4.25% from 3.75%-4.00% and 4.4% on a 50-point move; the Fed's preferred PCE inflation gauge was 3.8% in October, above its 2.0% target, the 10-year Treasury closed Fri at about 5.02%, and Chair Kevin Warsh's press conference and updated projections are due Dec 9 at 2:00 PM ET",
-   "source": "WSNext / CME FedWatch",
-   "date": "2026-12-06"
+   "headline": "November jobs report, released Fri Dec 4 — U.S. employers unexpectedly shed 6,000 jobs in November, missing the WSJ consensus of 86,000 added, while the unemployment rate fell to 4.0% from 4.1% as the workforce shrank by 178,000; average hourly earnings rose just 3% over the year, lagging inflation, and couriers and messengers cut 22,000 jobs heading into the holiday shipping season",
+   "source": "Bureau of Labor Statistics / CFO Dive / WSJ",
+   "date": "2026-12-04"
+  },
+  {
+   "headline": "Fed hike still seen as near-certain for the Dec 8-9 meeting — CME FedWatch put the odds of a 25-basis-point hike at more than 94% after the jobs report, which would lift the target range to 4.00%-4.25% from 3.75%-4.00%; the 10-year Treasury yield eased to about 5.01% after the report, and the University of Michigan's preliminary December consumer sentiment rose to 55.7 from 51.5 in November, with year-ahead inflation expectations down to 3.5%",
+   "source": "CME FedWatch / AP via ATLIA / University of Michigan",
+   "date": "2026-12-05"
   },
   {
    "headline": "Mortgage rates weekly recap to Dec 5 — Freddie Mac's Dec 3 survey put the 30-year fixed at 7.21%, unchanged from the week before and up from 6.19% a year earlier, with the 15-year at 6.50%; the daily Optimal Blue benchmark stood at 7.27% in the Dec 3 observation, up 15 basis points from 7.12% on Nov 25",
@@ -49,8 +49,8 @@
    "date": "2026-12-05"
   },
   {
-   "headline": "Sports Sun Dec 6 — NBA: Orlando Magic (10-10, won 3 straight, last beat Dallas 104-96 on Dec 2) at Cleveland Cavaliers (10-12) today at 6:00 PM ET at Rocket Arena, with Paolo Banchero out for Orlando and Evan Mobley out for Cleveland; Miami Heat last beat Washington 125-121 on Thu Dec 3, Heat next Mon Dec 7 at Indiana. NFL today: Jacksonville Jaguars (8-3) at Chicago Bears (9-2) 1:00 PM ET, Los Angeles Chargers (1-10) at Tampa Bay Buccaneers (3-8) 1:00 PM ET, Miami Dolphins (1-10) at Denver Broncos (8-3) 4:05 PM ET",
-   "source": "Sports Illustrated / Yardbarker / SportsTalkFlorida / Fox Sports",
+   "headline": "Sports Sun Dec 6 — NFL live in the 4th quarter: Tampa Bay Buccaneers (3-8) lead the Los Angeles Chargers (1-10) 20-12 at Raymond James Stadium, and the Chicago Bears (9-2) lead the Jacksonville Jaguars (8-3) 20-9 at Soldier Field; Miami Dolphins (1-10) at Denver Broncos (8-3) kicked off 4:05 PM ET. NBA tonight: Orlando Magic (10-10) at Cleveland Cavaliers (10-12) 6:00 PM ET, with Paolo Banchero out for Orlando and Evan Mobley out for Cleveland; Miami Heat next play Mon Dec 7 at Indiana after beating Washington 125-121 on Dec 3",
+   "source": "Sportradar / SportsTalkFlorida / Fox Sports",
    "date": "2026-12-06"
   }
  ],
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-06T12:00:37-05:00",
+ "updatedAt": "2026-12-06T15:56:24-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
