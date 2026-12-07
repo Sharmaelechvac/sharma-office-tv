@@ -56,6 +56,12 @@
  ],
  "newBids": [
   {
+   "date": "2026-12-07",
+   "project": "West Alva -Commercial Warehouse",
+   "from": "EnviroStruct, LLC",
+   "received": "Mon 12:13 PM"
+  },
+  {
    "date": "2026-12-04",
    "project": "Firestone Complete Auto Care | Palm Bay, FL: Electrical",
    "from": "Schaefer General Contracting Service",
@@ -102,12 +108,6 @@
    "project": "Churches Chicken Interior Buildout: HVAC",
    "from": "Great Southern Constructors LLC",
    "received": "Thu 9:31 AM"
-  },
-  {
-   "date": "2026-12-02",
-   "project": "Firestone - Palm Bay: HVAC",
-   "from": "Great Southern Constructors LLC",
-   "received": "Wed 10:41 AM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-07T11:58:58-05:00",
+ "updatedAt": "2026-12-07T12:24:45-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
