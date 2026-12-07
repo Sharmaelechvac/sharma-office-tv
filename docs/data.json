@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-07T13:24:42-05:00",
+ "updatedAt": "2026-12-07T13:50:00-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
@@ -150,14 +150,14 @@
   "date": "2026-12-07",
   "entries": [
    {
-    "time": "",
+    "time": "1:30 PM",
     "trade": "hvac",
     "type": "HVAC — Rough Mechanical",
     "address": "14065 SW 48th Ave, Ocala, FL",
     "permit": "BLDR-26-07-19613",
     "inspector": "Anthony Prinzi",
     "contact": "(352) 816-0843",
-    "note": "Rough Mechanical #279097-2026 — Scheduled Mon Dec 7 · Crew covers"
+    "note": "Rough Mechanical #279097-2026 — APPROVED, completed Mon Dec 7, 1:30 PM · Checklist General Comments Passed: Yes, no inspector note · Crew covers"
    }
   ]
  }
