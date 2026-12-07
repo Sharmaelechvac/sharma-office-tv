@@ -57,6 +57,12 @@
  "newBids": [
   {
    "date": "2026-12-07",
+   "project": "Construct LINAC Room & Support Space at Lake Nona VA",
+   "from": "CAVU Construction",
+   "received": "Mon 6:11 PM"
+  },
+  {
+   "date": "2026-12-07",
    "project": "HFT #485 - Winter Garden - Class III Legacy - Refresh",
    "from": "ACT Construction",
    "received": "Mon 4:54 PM"
@@ -102,12 +108,6 @@
    "project": "Suite 303 - 2250 Lucien Way - Progress Residential",
    "from": "Timed Construction",
    "received": "Thu 2:33 PM"
-  },
-  {
-   "date": "2026-12-03",
-   "project": "Firestone - Palm Bay, FL: Electrical & HVAC",
-   "from": "DeLauter Development",
-   "received": "Thu 12:52 PM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-07T17:24:47-05:00",
+ "updatedAt": "2026-12-07T18:24:08-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
