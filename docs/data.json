@@ -57,6 +57,12 @@
  "newBids": [
   {
    "date": "2026-12-07",
+   "project": "Lowes Orlando, FL restroom remodel : Electrical",
+   "from": "Prime Retail Services Inc.",
+   "received": "Mon 12:57 PM"
+  },
+  {
+   "date": "2026-12-07",
    "project": "West Alva -Commercial Warehouse",
    "from": "EnviroStruct, LLC",
    "received": "Mon 12:13 PM"
@@ -102,12 +108,6 @@
    "project": "Churches Chicken Interior Buildout: Electrical",
    "from": "Great Southern Constructors LLC",
    "received": "Thu 9:31 AM"
-  },
-  {
-   "date": "2026-12-03",
-   "project": "Churches Chicken Interior Buildout: HVAC",
-   "from": "Great Southern Constructors LLC",
-   "received": "Thu 9:31 AM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-07T12:24:45-05:00",
+ "updatedAt": "2026-12-07T13:24:42-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
