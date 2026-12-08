@@ -4,53 +4,48 @@
  ],
  "news": [
   {
-   "headline": "Central Florida Tue Dec 8 — NWS Melbourne (2:30 AM discussion): a weak cool front sagging into Central Florida is producing a few showers, an occasional lightning storm, stratus and patchy morning fog, with locally dense fog under a mile at times; isolated to scattered showers continue today through Wednesday (20-30% chances, highest south), highs in the mid-70s to mid-80s, and prolonged river flooding continues along the St. Johns River with all east-central Florida points in Major Flood Stage; a stronger front Wed night-Thu brings higher rain chances, then a quick shot of cooler air late week with Friday and Saturday morning lows and wind chills dipping toward 40 in many places; Melbourne forecast high 81°F, low 68°F, 20% shower chance",
-   "source": "NWS Melbourne / Space Coast Morning Brief",
+   "headline": "Central Florida Tue Dec 8 midday — Melbourne mostly cloudy at 77°F at noon (humidity 82%, NE wind 4 mph), with a River Flood Warning in effect; Weather.com's daily summary for Melbourne: high 78°F, low 68°F, PM showers with a 50% rain chance today, then mostly cloudy Wed Dec 9 with a high near 80°F and a 20% rain chance",
+   "source": "Weather.com / NWS Melbourne",
    "date": "2026-12-08"
   },
   {
-   "headline": "Builder earnings — Toll Brothers reported fiscal Q4 results after the close Mon Dec 7: earnings of $4.11 per diluted share missed the $4.88 consensus, on revenue of $3.63 billion that beat estimates; net income was $381.4 million vs. $446.7 million a year ago, home sales revenue rose to $3.55 billion, deliveries were 3,432 homes at an average price near $1,034,000, net signed contracts fell to $2.11 billion (2,217 homes) and backlog ended at $4.81 billion (4,097 homes); CEO Karl Mistry said demand slowed meaningfully in the quarter, and the company guided to 8,500-9,500 deliveries in fiscal 2027; shares fell in after-hours and premarket trading, with a conference call Tue Dec 8 at 8:30 AM ET",
-   "source": "Toll Brothers / Globe Newswire via Morningstar / Zacks / WSJ",
+   "headline": "Builder earnings — Toll Brothers shares fell 6.3% in Tue Dec 8 premarket trading to $135.49 after fiscal Q4 results reported after Monday's close: earnings of $4.11 per diluted share (vs. $4.58 a year ago), net income of $381.4 million, and net signed contract value down to $2.11 billion from $2.53 billion, as buyer demand slowed meaningfully in the quarter; the company discussed the results on its 8:30 AM ET Tuesday conference call",
+   "source": "Toll Brothers / Globe Newswire via Morningstar / Unusual Whales",
+   "date": "2026-12-08"
+  },
+  {
+   "headline": "Florida construction — NR Investments landed a $130 million HUD-backed construction loan from Walker & Dunlop for Uni+Dos in Miami's Arts & Entertainment district, Commercial Observer reported Dec 7: the 31-story project at 1445 North Miami Avenue will have 398 apartments, all income-restricted for households earning 60% to 140% of area median income, plus 8,500 square feet of ground-floor retail; the loan is scheduled to mature in 2069",
+   "source": "Commercial Observer",
    "date": "2026-12-07"
   },
   {
-   "headline": "Florida housing — Miami preconstruction market is shifting toward construction milestones, per a Dec 5 update: Miami-Dade reported 17.5 months of inventory for condominiums and townhouses as of Dec 2, based on November sales of 721 units, total home sales were up 4% year-to-date through October vs. 2025, and loan originations through October reached $13.4 billion, up 3% year over year; Faena Residences Miami broke ground on the Miami River after closing an $817 million construction loan in October",
-   "source": "The Miami Properties / MIAMI REALTORS",
-   "date": "2026-12-05"
-  },
-  {
-   "headline": "Florida Building Code 9th Edition (2026) takes effect Dec 31, 2026 — permit applications submitted on or after that date must comply with the new edition, which moves Florida to the 2023 National Electrical Code; Miami-Dade says online portal submissions received after 4 p.m. on Dec 30 will be subject to the 2026 edition, and expired applications that do not meet extension criteria will need a new process number and plans complying with the 9th Edition; HB 803 changes already in effect since July 1 include a permit exemption for some single-family work under $7,500 by written request and 5-business-day reviews for some small permits",
-   "source": "Miami-Dade County RER / Florida Building Commission",
+   "headline": "Florida Building Code 9th Edition (2026) takes effect Dec 31, 2026 — permit applications submitted on or after that date must comply with the new edition, which is based on the 2024 International Codes and moves Florida electrical work to the 2023 National Electrical Code (from NEC 2020); Miami-Dade says online portal submissions received after 4 p.m. on Dec 30 will be subject to the 2026 edition, and Hillsborough County says submissions on or after Dec 31 must state the 9th Edition and NEC 2023",
+   "source": "Florida Building Commission / Miami-Dade County / Hillsborough County",
    "date": "2026-12-01"
   },
   {
-   "headline": "Copper Tue Dec 8 — benchmark LME copper rebounded after a two-day decline of nearly 3%, trading near $12,300 per tonne ahead of the Federal Reserve decision; Reuters reported three-month copper up 0.9% at $12,200.50 a tonne at 1030 GMT on tight availability and rising imports in China, while Bloomberg reported copper 1.7% higher at $12,298 a tonne on the LME; North American scrap benchmarks fell Mon Dec 7, with #1 Copper Bare Bright and other clean copper grades down 10 cents per pound on the ScrapMonster index",
-   "source": "Reuters via TradingView / Bloomberg via Moneyweb / ScrapMonster",
+   "headline": "Copper Tue Dec 8 — benchmark three-month copper on the LME rebounded after a two-day decline of nearly 3%: Reuters reported it up 0.9% at $12,200.50 a metric ton at 1030 GMT on tight availability and rising imports in China, with the most-traded Shanghai contract up 1.05% to 94,370 yuan; Bloomberg reported copper 1.7% higher at $12,298 a ton, and China's copper imports hit a two-year high of 503,000 tonnes in November",
+   "source": "Reuters via TradingView / Bloomberg via Moneyweb / SP Angel",
    "date": "2026-12-08"
   },
   {
-   "headline": "HVAC price increases — A. O. Smith's 9.5% increase on water heaters took effect Mon Dec 7, the largest on ACHR News' December list of 13 manufacturers with most increases 3% to 8%; still ahead: Dayus Register & Grille up 6% on average Dec 14, International Comfort Products (ICP) up to 7.5% on residential equipment Dec 14, and Wilo up 7.5% on pumps Dec 15; Genesis Cable and Southwire cut most thermostat wire prices on Dec 1",
+   "headline": "HVAC price increases — A. O. Smith's 9.5% increase on water heaters, the largest on ACHR News' December list of 13 manufacturers (most increases 3% to 8%), took effect Mon Dec 7; still ahead: Dayus Register & Grille up 6% on average Dec 14, International Comfort Products (ICP) up to 7.5% on residential equipment Dec 14, and Wilo up 7.5% on pumps Dec 15; Genesis Cable and Southwire cut most thermostat wire prices on Dec 1",
    "source": "ACHR News",
    "date": "2026-12-02"
   },
   {
-   "headline": "Fed decision Wed Dec 9 at 2:00 PM ET — the FOMC's two-day meeting runs Tue-Wed Dec 8-9, and markets price roughly a 95% to 100% chance of a 25-basis-point hike that would lift the target range from 3.75%-4.00% to 4.00%-4.25%, according to CME FedWatch; October PCE inflation stood at 3.8%, above the Fed's 2% target, November payrolls unexpectedly fell by 6,000, and investors say the updated dot plot and Chair Kevin Warsh's press conference will matter more than the widely expected hike itself",
-   "source": "CME FedWatch / Reuters / Financial Times via Swikblog",
-   "date": "2026-12-07"
+   "headline": "Fed decision Wed Dec 9 at 2:00 PM ET — the FOMC's two-day meeting runs Tue-Wed Dec 8-9; Reuters reported Dec 8 that markets were pricing a 93% probability of a 25-basis-point hike and a 7% chance of a 50-basis-point increase, based on CME FedWatch, which would lift the target range from 3.75%-4.00% to 4.00%-4.25%; all 93 economists in a Reuters poll published Dec 2 expected the 25-basis-point move, and investors will watch the updated projections and Chair Kevin Warsh's 2:30 PM press conference",
+   "source": "Reuters via CNBC TV18 / TradingView",
+   "date": "2026-12-08"
   },
   {
-   "headline": "Markets Mon Dec 7 close — U.S. stocks fell as Tesla and Nvidia led a technology selloff ahead of the Fed decision: the S&P 500 fell 1.02% to 7,222.54, the Dow fell 340.18 points (-0.67%) to 50,420.61, and the Nasdaq fell 1.49% to 23,826.04; Tesla sank about 10.4% to $368.12 after Tesla-SpaceX merger talks ended, and Nvidia fell 5.72%",
-   "source": "Dim Sum Daily / Vista Partners / California Outlook",
-   "date": "2026-12-07"
+   "headline": "Markets Tue Dec 8 open — U.S. stocks opened modestly higher after Monday's selloff as the Fed meeting began: the Dow opened up 67.37 points (+0.13%) at 50,487.98, the S&P 500 rose 10.19 points (+0.14%) to 7,232.76, and the Nasdaq Composite gained 41.70 points (+0.18%) to 23,867.73; Monday's close was S&P 500 7,222.54 (-1.02%), Dow 50,420.61 (-340.18 points) and Nasdaq 23,826.04 (-1.49%), led by Tesla (-10.4%) and Nvidia (-5.7%)",
+   "source": "Jin10 via Binance / Zacks",
+   "date": "2026-12-08"
   },
   {
-   "headline": "Florida contractor law — two Jacksonville roofing companies, Florida Roof Specialists Inc. and Minorcan Construction Group Inc., agreed to a $500,000 consent judgment with the Florida Attorney General's Office in a case involving insurance-funded roof replacements, Roofing Contractor reported Dec 3; the judgment requires both companies to shut down",
-   "source": "Roofing Contractor via Augmented Trades",
-   "date": "2026-12-03"
-  },
-  {
-   "headline": "Sports Mon Dec 7 finals — NBA: Indiana Pacers beat the Miami Heat 138-110 in Indianapolis, with Tyrese Haliburton scoring 33 points in 21 minutes in his second game back from a hamstring strain and Pascal Siakam adding 22; Bam Adebayo led Miami with 20, and the Heat were without Giannis Antetokounmpo (toe); Orlando Magic's latest result remains Sunday's 118-105 win at Cleveland, with Franz Wagner scoring 37; NFL Sunday finals: Tampa Bay Buccaneers beat the Los Angeles Chargers 20-12, Jacksonville Jaguars lost at the Chicago Bears 27-9, and Miami Dolphins lost at the Denver Broncos 41-10; Monday Night Football: Seattle Seahawks beat the Dallas Cowboys 36-10",
-   "source": "Field Level Media via MWC Radio / WFIW Scoreboard / BIA808",
+   "headline": "Sports Mon Dec 7 finals — NBA: Indiana Pacers beat the Miami Heat 138-110 in Indianapolis, with Tyrese Haliburton scoring 33 points in 21 minutes in his second game back from a hamstring strain, Pascal Siakam adding 22 and Bam Adebayo leading Miami with 20 (Heat without Giannis Antetokounmpo, toe); Orlando Magic's latest result remains Sunday's 118-105 win at Cleveland behind Franz Wagner's 37, and the Heat next host Cleveland on Thu Dec 10; NFL Sunday finals: Tampa Bay Buccaneers beat the Los Angeles Chargers 20-12, Jacksonville Jaguars lost at the Chicago Bears 27-9, and Miami Dolphins lost at the Denver Broncos 41-10; Monday Night Football: Seattle Seahawks beat the Dallas Cowboys 36-10",
+   "source": "Field Level Media via MWC Radio / WFIW / Sportradar",
    "date": "2026-12-07"
   }
  ],
@@ -118,7 +113,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-08T11:24:52-05:00",
+ "updatedAt": "2026-12-08T12:00:04-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
