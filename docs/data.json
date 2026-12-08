@@ -52,6 +52,12 @@
  "newBids": [
   {
    "date": "2026-12-08",
+   "project": "Shake Shack - Clermont",
+   "from": "FRONTIER Building",
+   "received": "Tue 2:38 PM"
+  },
+  {
+   "date": "2026-12-08",
    "project": "Webster Playground Enhancement Project",
    "from": "Saboungi Construction",
    "received": "Tue 10:48 AM"
@@ -97,12 +103,6 @@
    "project": "WM Melbourne #3538-243",
    "from": "Case Contracting",
    "received": "Fri 9:50 AM"
-  },
-  {
-   "date": "2026-12-04",
-   "project": "Fire Station # 7 – Apparatus Storage: Electrical & HVAC",
-   "from": "GSB Construction & Development",
-   "received": "Fri 9:06 AM"
   }
  ],
  "tasks": [
@@ -113,7 +113,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-08T12:00:04-05:00",
+ "updatedAt": "2026-12-08T15:25:14-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
