@@ -56,6 +56,12 @@
  ],
  "newBids": [
   {
+   "date": "2026-12-08",
+   "project": "Webster Playground Enhancement Project",
+   "from": "Saboungi Construction",
+   "received": "Tue 10:48 AM"
+  },
+  {
    "date": "2026-12-07",
    "project": "Construct LINAC Room & Support Space at Lake Nona VA",
    "from": "CAVU Construction",
@@ -102,12 +108,6 @@
    "project": "Fire Station # 7 – Apparatus Storage: Electrical & HVAC",
    "from": "GSB Construction & Development",
    "received": "Fri 9:06 AM"
-  },
-  {
-   "date": "2026-12-03",
-   "project": "Suite 303 - 2250 Lucien Way - Progress Residential",
-   "from": "Timed Construction",
-   "received": "Thu 2:33 PM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-08T07:40:01-05:00",
+ "updatedAt": "2026-12-08T11:24:52-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
