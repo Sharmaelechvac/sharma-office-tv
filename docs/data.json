@@ -56,6 +56,12 @@
  ],
  "newBids": [
   {
+   "date": "2026-12-09",
+   "project": "12 Malauka Lane Ct",
+   "from": "BR Ross Construction Group LLC",
+   "received": "Wed 12:01 PM"
+  },
+  {
    "date": "2026-12-08",
    "project": "Shake Shack - Clermont",
    "from": "FRONTIER Building",
@@ -102,12 +108,6 @@
    "project": "Firestone Complete Auto Care | Palm Bay, FL: HVAC",
    "from": "Schaefer General Contracting Service",
    "received": "Fri 2:02 PM"
-  },
-  {
-   "date": "2026-12-04",
-   "project": "WM Melbourne #3538-243",
-   "from": "Case Contracting",
-   "received": "Fri 9:50 AM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-09T11:59:22-05:00",
+ "updatedAt": "2026-12-09T12:24:57-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
