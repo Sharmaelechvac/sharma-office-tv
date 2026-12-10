@@ -57,6 +57,12 @@
  "newBids": [
   {
    "date": "2026-12-10",
+   "project": "Shake Shack - Melbourne (Tenant Buildout)",
+   "from": "FRONTIER Building",
+   "received": "Thu 3:29 PM"
+  },
+  {
+   "date": "2026-12-10",
    "project": "Gillheeney",
    "from": "Licciardello Construction Inc.",
    "received": "Thu 2:29 PM"
@@ -102,12 +108,6 @@
    "project": "WGCC Image Builders Shell - Warehouse: Electrical",
    "from": "MEC General Contractors",
    "received": "Wed 2:29 PM"
-  },
-  {
-   "date": "2026-12-09",
-   "project": "12 Malauka Lane Ct",
-   "from": "BR Ross Construction Group LLC",
-   "received": "Wed 12:01 PM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-10T15:56:44-05:00",
+ "updatedAt": "2026-12-10T16:25:08-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
