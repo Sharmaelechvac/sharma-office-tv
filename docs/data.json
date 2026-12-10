@@ -57,6 +57,30 @@
  "newBids": [
   {
    "date": "2026-12-10",
+   "project": "Gillheeney",
+   "from": "Licciardello Construction Inc.",
+   "received": "Thu 2:29 PM"
+  },
+  {
+   "date": "2026-12-10",
+   "project": "Rehfeldt",
+   "from": "Licciardello Construction Inc.",
+   "received": "Thu 2:29 PM"
+  },
+  {
+   "date": "2026-12-10",
+   "project": "MKU Build Out",
+   "from": "Accelerated Construction Services",
+   "received": "Thu 2:27 PM"
+  },
+  {
+   "date": "2026-12-10",
+   "project": "Fortuna Bakery Build Out",
+   "from": "Accelerated Construction Services",
+   "received": "Thu 2:27 PM"
+  },
+  {
+   "date": "2026-12-10",
    "project": "Stashchak",
    "from": "Quality Brothers Construction",
    "received": "Thu 12:39 PM"
@@ -84,30 +108,6 @@
    "project": "12 Malauka Lane Ct",
    "from": "BR Ross Construction Group LLC",
    "received": "Wed 12:01 PM"
-  },
-  {
-   "date": "2026-12-08",
-   "project": "Shake Shack - Clermont",
-   "from": "FRONTIER Building",
-   "received": "Tue 2:38 PM"
-  },
-  {
-   "date": "2026-12-08",
-   "project": "Webster Playground Enhancement Project",
-   "from": "Saboungi Construction",
-   "received": "Tue 10:48 AM"
-  },
-  {
-   "date": "2026-12-07",
-   "project": "Construct LINAC Room & Support Space at Lake Nona VA",
-   "from": "CAVU Construction",
-   "received": "Mon 6:11 PM"
-  },
-  {
-   "date": "2026-12-07",
-   "project": "HFT #485 - Winter Garden - Class III Legacy - Refresh",
-   "from": "ACT Construction",
-   "received": "Mon 4:54 PM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-10T13:26:33-05:00",
+ "updatedAt": "2026-12-10T15:25:37-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
