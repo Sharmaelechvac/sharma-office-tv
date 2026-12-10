@@ -57,6 +57,12 @@
  "newBids": [
   {
    "date": "2026-12-10",
+   "project": "Stashchak",
+   "from": "Quality Brothers Construction",
+   "received": "Thu 12:39 PM"
+  },
+  {
+   "date": "2026-12-10",
    "project": "AVA Nail Lounge Interior Build Out - Kissimmee: Electrical",
    "from": "Great Southern Constructors LLC",
    "received": "Thu 9:41 AM"
@@ -102,12 +108,6 @@
    "project": "HFT #485 - Winter Garden - Class III Legacy - Refresh",
    "from": "ACT Construction",
    "received": "Mon 4:54 PM"
-  },
-  {
-   "date": "2026-12-07",
-   "project": "Lowes Orlando, FL restroom remodel : Electrical",
-   "from": "Prime Retail Services Inc.",
-   "received": "Mon 12:57 PM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-10T11:59:29-05:00",
+ "updatedAt": "2026-12-10T13:26:33-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
