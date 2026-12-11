@@ -4,53 +4,53 @@
  ],
  "news": [
   {
-   "headline": "Central Florida Thu Dec 10 afternoon — Melbourne was partly cloudy and 75°F at 4:00 PM (humidity 71%, wind WNW 15 mph gusting 24 mph) and Orlando was cloudy and 71°F (wind W 13 mph gusting 21 mph); the River Flood Warning for the St. Johns River remains in effect for Melbourne and a Small Craft Advisory runs Thu 7:00 PM to Fri 10:00 AM EST, with no alerts issued for Orlando; skies clear tonight with lows near 50-51°F, and Friday is sunny and cooler — high 63-64°F, lows 44-49°F Friday night",
+   "headline": "Central Florida Fri Dec 11 morning — Melbourne was clear and 55°F at 7:00 AM (feels 51°F, humidity 59%, wind NW 15 mph gusting 26 mph) and Orlando was clear and 52°F (feels 47°F, wind NW 12 mph gusting 23 mph); for Melbourne a River Flood Warning remains in effect, a Beach Hazard Statement runs Fri 2:54 AM to Sat 1:00 AM EST and a Small Craft Advisory runs until Fri 10:00 AM EST, with no alerts issued for Orlando; today is sunny and cool — Melbourne high 64°F / low 49°F, Orlando high 63°F / low 45°F — but Weather.com warns the next El Niño storm reaches Florida early Sunday, with a Level 2 of 5 severe risk Sunday for Central Florida including Orlando and Tampa (damaging wind gusts the main threat, a few tornadoes possible) and flooding possible from the Panhandle to Central Florida Sunday into Monday",
    "source": "NWS Melbourne / Weather.com",
+   "date": "2026-12-11"
+  },
+  {
+   "headline": "Orlando area has nearly 15,000 apartments under construction for delivery through 2030 — Yardi Matrix counts 9,755 units underway in Orlando (6.4% of its existing apartment stock, second-largest pipeline of any Florida city behind Miami's 15,374) and 5,232 in Kissimmee (16.5% of its existing stock, fifth statewide), with smaller pipelines in Apopka (about 1,600), St. Cloud (about 1,000) and Sanford (about 900); on the for-sale side, Osceola County single-family homes sold at a median $412,628 in November 2026, down 6.5% from a year earlier",
+   "source": "Yardi Matrix via WFTV / Momentum Realty",
    "date": "2026-12-10"
   },
   {
-   "headline": "South Florida permits shift north in 2026, verified Dec 10 — Palm Beach County authorized 6,634 housing units January through October, a 37.6% share of the three-county total and up 75% year over year, while Miami-Dade fell 22.3% to 9,028 units and Broward fell 21.6% to 1,977; the three counties together authorized 17,639 units, down just 1.6%, with Palm Beach multifamily units in buildings of five or more more than doubling to 3,471 and its single-family permits up 42% to 3,018",
-   "source": "The American Developer / U.S. Census Bureau Building Permits Survey",
+   "headline": "Florida Building Code 9th Edition (2026) takes effect in 20 days, on Dec 31, 2026 — the edition in effect on the permit application date governs the work for the life of the permit (F.S. 553.73(7)(d)), and Florida moves to the 2023 National Electrical Code; local cutoffs are tighter than the state date — Miami-Dade treats portal submissions after 4:00 PM on Dec 30 as 9th Edition projects and Tampa requires plans submitted and the application accepted by Dec 31 to stay under the 8th Edition; new rules include corrosion-resistance for fasteners and connectors within 3,000 feet of a saltwater coastline, flood-zone outdoor equipment replaced after flood damage raised to at least the first-floor height or 4 feet above grade, a smoke alarm or heat detector in every attached garage, vehicle-impact protection for home batteries in garages, and listed equipment for EV chargers",
+   "source": "Miami-Dade County / Rheace Contracting / Florida Building Commission",
    "date": "2026-12-10"
   },
   {
-   "headline": "Taylor Morrison's Esplanade at Cammaray leads this week's Central/Southwest Florida new-construction round-up (Dec 10) — the builder has broken ground on its third Esplanade community in Lakewood Ranch, a gated community of approximately 1,200 residences including single-family homes and condos southeast of Esplanade at Azario, with homes from 1,483 to 2,903 square feet; sales are expected to begin in early 2027 and a VIP interest list is now forming, with no prices announced yet",
-   "source": "Broker Brink / Lakewood Ranch",
+   "headline": "Copper Thu Dec 10 — front-month COMEX copper settled 1.86% lower at $5.4750 a pound (down 10.35 cents), and LME three-month copper fell to $12,110 a metric ton in the Dec 11 Sucden report on Dec 10 data (17:30), giving back all of Wednesday's gains after a brief spike to around $12,370 on the U.S. inflation data faded, with Sucden seeing little to stop copper drifting back toward $12,000/t as the dollar stays firm and the China squeeze fades; ScrapMonster's Dec 4-10 weekly report put COMEX at $5.4935 a pound, down about 3.55% on the week, and LME three-month at $12,115.50 a tonne",
+   "source": "Morningstar / Dow Jones Data Talk; Sucden Financial; ScrapMonster",
    "date": "2026-12-10"
   },
   {
-   "headline": "Florida Building Code 9th Edition (2026) takes effect Dec 31, 2026 — three weeks out: the edition in effect on the permit application date governs the work for the life of the permit (F.S. 553.73(7)(d)), and local cutoffs are tighter than the state date — the City of Rockledge transitions to the 9th Edition and the 2023 National Electrical Code on Jan 1, 2027 with a deadline of 3:00 PM on Dec 31, 2026 for applications under the current codes, Miami-Dade treats portal submissions after 4:00 PM on Dec 30 as 9th Edition projects, and Tampa requires plans submitted and the application accepted by Dec 31 to stay under the 8th Edition; the 9th Edition also adds A2L refrigerant system rules and new cooling-equipment sizing and refrigerant-piping tests for HVAC permits filed on or after Dec 31",
-   "source": "City of Rockledge / Florida Building Commission / Freedom Code Compliance",
+   "headline": "HVAC December price changes — 13 manufacturers are adjusting prices this month per ACHR News (Dec 2): Dec 1 increases included Aspen Manufacturing 4-6%, Mars Air Systems 5%, Mill-Rose 5-6%, Nu-Calgon about 3% on average, RectorSeal 0-6%, Seal-Tite about 8% and Southwark 8%, while Genesis Cable and Southwire cut prices on hybrid copper products and most thermostat wire and raised non-copper products; still ahead — A. O. Smith water heaters rose 9.5% on Dec 7, Dayus Register & Grille rises about 6% on Dec 14, ICP (Heil, Tempstar, Comfortmaker) rises up to 7.5% on residential equipment Dec 14, and Wilo pumps rise 7.5% on Dec 15",
+   "source": "ACHR News / HVAC Bulletin",
    "date": "2026-12-10"
   },
   {
-   "headline": "Copper Thu Dec 10 — front-month COMEX copper settled 1.86% lower at $5.4750 a pound, and benchmark three-month copper on the London Metal Exchange fell 0.9% to $12,247 a metric ton by 1015 GMT after rising 1.6% the prior session, as a stronger dollar and worries that firmer U.S. interest rates will curb growth and metals demand weighed on prices after the Fed's rate hike",
-   "source": "Morningstar / Dow Jones Data Talk; Reuters via TradingView",
+   "headline": "November CPI (released Thu Dec 10) and the Fed — headline CPI fell 0.1% on the month and rose 3.7% year over year, both in line with expectations, as gasoline fell 8.6%; core CPI rose 0.2% on the month and 2.9% year over year, its highest since May; the report landed a day after the Fed's unanimous (12-0) quarter-point hike Wed Dec 9 to a 4.00%-4.25% target range, its second hike of 2026, with the median projection pointing to two more hikes in 2027 (end-2027 dot at 4.6%) and traders pricing a 78.1% chance of another hike of at least 25 basis points at the Jan 26-27, 2027 meeting",
+   "source": "Bureau of Labor Statistics / Federal Reserve via Reuters",
    "date": "2026-12-10"
   },
   {
-   "headline": "HVAC price increases land within days — ICP (Heil, Tempstar, Comfortmaker) raises residential equipment up to 7.5% on Mon Dec 14, and Carrier's increases take effect Tue Dec 15: 8% on residential equipment, 6% on light commercial and 10% on U.S. commercial HVAC; Dayus Register & Grille rises an average of 6% on Dec 14 and Wilo pumps rise 7.5% on Dec 15, while A. O. Smith's 9.5% water heater increase took effect Dec 7; Carrier said it expects to realize only about 2-3% of the residential increase, its historical capture rate",
-   "source": "ACHR News / Carrier via Goldman Sachs Industrials Conference",
+   "headline": "Markets Thu Dec 10 close — stocks fell sharply despite the in-line CPI, on the hawkish Fed outlook: the S&P 500 fell 2.91% to 7,046.57, the Nasdaq Composite fell 3.03% to 23,334.34 and the Dow fell 3.13% to 49,148.59, the worst session since early November, with all 11 sectors down and 474 of 500 S&P stocks lower; the VIX jumped 26.5% to 26.23, the dollar index rose to about 105.44-105.67, Nvidia fell more than 4-5% and AI chip names were hit hardest, while the 10-year Treasury held around 4.92-4.93%",
+   "source": "RiskCurve / Quant Markets Research / Reuters",
    "date": "2026-12-10"
   },
   {
-   "headline": "November CPI released Thu Dec 10 at 8:30 AM ET — headline CPI fell 0.1% on the month, its first monthly decline since June, and rose 3.7% year over year, both in line with expectations, as energy prices fell 4.6% and gasoline fell 8.6%; core CPI rose 0.2% on the month and 2.9% year over year, a six-month high, with shelter up 0.4% on the month; the report follows the Fed's unanimous (12-0) quarter-point hike Wed Dec 9 to a 4.00%-4.25% target range, its second hike of 2026, with projections pointing to two more hikes in 2027 ahead of the next meeting Jan 26-27, 2027",
-   "source": "Bureau of Labor Statistics via Reuters / CNN / Zacks",
+   "headline": "Federal funding deadline is tonight, Fri Dec 11 at midnight — current funding (P.L. 119-103) runs through Dec 11, and Congress has not yet enacted a replacement, leaving a shutdown and federal contract payment delays possible; the House passed a stopgap on Wed Dec 9 by 344-74 (H.R. 1520) funding the government through Mar 19, 2027 with full-year FY2027 funding for Military Construction/Veterans Affairs and the Legislative Branch, but a Senate cloture vote on its own vehicle (H.R. 2913) failed 45-50 on Dec 9 and the House bill had not cleared the Senate as of Thu evening Dec 10; separately, SAM.gov showed 60 open federal small-business set-aside contracts in Florida on Dec 11 (49 open for bids), with FY2026 set-aside awards in Florida totaling 7,620 contracts worth $1.5B",
+   "source": "House Appropriations / Senate Press Gallery via Poland.us; Govly; BidFox / SAM.gov",
    "date": "2026-12-10"
   },
   {
-   "headline": "Markets Thu Dec 10 — indexes slid into the afternoon on the sticky core CPI and the hawkish Fed outlook: as of 11:34 AM ET the S&P 500 was down 1.82% to 7,126, the Nasdaq Composite down 1.70% to 23,660 and the Dow down 2.21% to 49,616, with Caterpillar down about 6% on news of a construction pause at an AI data center project and Nvidia down 4.42%; chip names were a bright spot early, with Broadcom up 7.5% after beating estimates and lifting its AI outlook and Micron up 3.5% after Wednesday's 11.1% gain; Wednesday's close was essentially flat — S&P 500 at 7,258, Nasdaq at 24,063 and Dow at 50,735",
-   "source": "Motley Fool / Yahoo Finance via LaunchKudos",
+   "headline": "NBA Florida Thu Dec 10 finals — Miami Heat (15-8) routed the Cleveland Cavaliers 139-89 at the Kaseya Center, leading 39-15 after the first quarter and 69-42 at halftime and by as many as 50, with Giannis Antetokounmpo scoring 21 and Bam Adebayo adding 20 points and 11 rebounds for Miami's ninth straight home win; the Orlando Magic (11-11) lost 106-101 to the Chicago Bulls at the Kia Center, ending Orlando's four-game winning streak — Josh Giddey led Chicago with 18 points and a late floater, while Kevin Porter Jr. scored 24 and Franz Wagner 21 for Orlando; next up, Orlando is at Philadelphia Sat Dec 12 and Miami hosts New York Sat Dec 12 at 8:30 PM ET",
+   "source": "Associated Press / AAP / SaintPicks NBA Recap",
    "date": "2026-12-10"
   },
   {
-   "headline": "NBA Florida Thu Dec 10 — both Florida teams are home tonight: Chicago Bulls (8-14) at Orlando Magic (11-10), 7:00 PM ET at the Kia Center, Orlando favored by 7.5 points with Paolo Banchero out (right high ankle sprain) for the Magic, who bring a four-game winning streak; Cleveland Cavaliers (10-13) at Miami Heat (14-8), 7:30 PM ET at the Kaseya Center, Miami favored by 1.5 points, with Giannis Antetokounmpo (left toe soreness) and Klay Thompson (left ankle sprain) both questionable for Miami",
-   "source": "Covers / TalkBasket / CBS Sports",
-   "date": "2026-12-10"
-  },
-  {
-   "headline": "NFL Florida Week 15 — Tampa Bay Buccaneers (4-8) at Baltimore Ravens (4-8) Sun Dec 13, 1:00 PM ET on FOX, Baltimore favored by 2.5 points; Miami Dolphins (1-11) host the Chicago Bears (10-2) Sun Dec 13, 1:00 PM ET on CBS at Hard Rock Stadium, Chicago favored by 15.5 points; Jacksonville Jaguars (8-4) host the Pittsburgh Steelers (8-4) Mon Dec 14, 8:15 PM ET on ESPN Monday Night Football at EverBank Stadium, Jacksonville favored by 6.5 points; Week 15 opens tonight, Thu Dec 10, 8:15 PM ET with Minnesota (-4.5) at New England",
-   "source": "Red Alert Wagers / StatSniper / Sports Illustrated",
+   "headline": "NFL — Week 14 closed Thu Dec 10 with the Minnesota Vikings (10-3) beating the New England Patriots 10-9 on Thursday Night Football in Foxborough (Jordan Mason rushing TD, Will Reichard 57-yard field goal, rookie Jacob Thomas interception in the final minute); Florida teams next play in Week 15 on Sun Dec 20, all at 1:00 PM ET — Tampa Bay Buccaneers (4-8) host the New Orleans Saints (3-9) at Raymond James Stadium on FOX (Tampa Bay favored by 5.5), Miami Dolphins (1-11) are at the Green Bay Packers (7-5) at Lambeau Field on FOX (Green Bay favored by 14.5), and Jacksonville Jaguars (8-4) are at the Houston Texans (5-7) on CBS (Jacksonville favored by 1.5)",
+   "source": "Reuters / Associated Press; NFL Week 15 schedule via NFLSchedules / FantasySportsEdge",
    "date": "2026-12-10"
   }
  ],
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-10T16:25:08-05:00",
+ "updatedAt": "2026-12-11T07:00:40-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
