@@ -56,6 +56,12 @@
  ],
  "newBids": [
   {
+   "date": "2026-12-14",
+   "project": "Webster Playground Enhancement Project: Electrical",
+   "from": "Saboungi Construction",
+   "received": "Mon 8:29 AM"
+  },
+  {
    "date": "2026-12-11",
    "project": "Construct LINAC Room & Support Space at Lake Nona Orlando FL: HVAC",
    "from": "Pacific Construction Services LLC",
@@ -102,12 +108,6 @@
    "project": "AVA Nail Lounge Interior Build Out - Kissimmee: Electrical",
    "from": "Great Southern Constructors LLC",
    "received": "Thu 9:41 AM"
-  },
-  {
-   "date": "2026-12-10",
-   "project": "AVA Nail Lounge Interior Build Out - Kissimmee: HVAC",
-   "from": "Great Southern Constructors LLC",
-   "received": "Thu 9:41 AM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-14T07:00:39-05:00",
+ "updatedAt": "2026-12-14T09:25:13-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
