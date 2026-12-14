@@ -57,6 +57,18 @@
  "newBids": [
   {
    "date": "2026-12-14",
+   "project": "Glass House Retail - Orlando, FL: Electrical & HVAC",
+   "from": "DeLauter Development",
+   "received": "Mon 3:38 PM"
+  },
+  {
+   "date": "2026-12-14",
+   "project": "UNF Alumni Drive Monument Sign Project",
+   "from": "Saboungi Construction",
+   "received": "Mon 3:18 PM"
+  },
+  {
+   "date": "2026-12-14",
    "project": "Stanton Optical 378 Clermont, FL: Electrical & HVAC",
    "from": "Horizon Retail Construction",
    "received": "Mon 1:52 PM"
@@ -96,18 +108,6 @@
    "project": "MKU Build Out",
    "from": "Accelerated Construction Services",
    "received": "Thu 2:27 PM"
-  },
-  {
-   "date": "2026-12-10",
-   "project": "Fortuna Bakery Build Out",
-   "from": "Accelerated Construction Services",
-   "received": "Thu 2:27 PM"
-  },
-  {
-   "date": "2026-12-10",
-   "project": "Stashchak",
-   "from": "Quality Brothers Construction",
-   "received": "Thu 12:39 PM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-14T15:57:34-05:00",
+ "updatedAt": "2026-12-14T16:25:32-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
