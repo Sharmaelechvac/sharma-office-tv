@@ -57,6 +57,12 @@
  "newBids": [
   {
    "date": "2026-12-14",
+   "project": "Stanton Optical 378 Clermont, FL: Electrical & HVAC",
+   "from": "Horizon Retail Construction",
+   "received": "Mon 1:52 PM"
+  },
+  {
+   "date": "2026-12-14",
    "project": "Webster Playground Enhancement Project: Electrical",
    "from": "Saboungi Construction",
    "received": "Mon 8:29 AM"
@@ -102,12 +108,6 @@
    "project": "Stashchak",
    "from": "Quality Brothers Construction",
    "received": "Thu 12:39 PM"
-  },
-  {
-   "date": "2026-12-10",
-   "project": "AVA Nail Lounge Interior Build Out - Kissimmee: Electrical",
-   "from": "Great Southern Constructors LLC",
-   "received": "Thu 9:41 AM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-14T12:00:33-05:00",
+ "updatedAt": "2026-12-14T14:25:45-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
