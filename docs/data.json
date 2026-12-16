@@ -57,6 +57,18 @@
  "newBids": [
   {
    "date": "2026-12-16",
+   "project": "Suwannee County Fairgrounds Livestock Building: Electrical & HVAC",
+   "from": "FSV Construction Company",
+   "received": "Wed 8:57 AM"
+  },
+  {
+   "date": "2026-12-16",
+   "project": "Lakeland Airport Terminal Hold Room Expansion: Electrical & HVAC",
+   "from": "FSV Construction Company",
+   "received": "Wed 8:29 AM"
+  },
+  {
+   "date": "2026-12-16",
    "project": "OC Corrections BRC Staff Showers: Electrical",
    "from": "S.A Casey Construction, Inc.",
    "received": "Wed 7:58 AM"
@@ -96,18 +108,6 @@
    "project": "Ross E Jeffries ES Fire Alarm Replacement: Direct-Digital Control System for HVAC",
    "from": "Foresight Construction Group, Inc.",
    "received": "Tue 10:57 AM"
-  },
-  {
-   "date": "2026-12-14",
-   "project": "Glass House Retail - Orlando, FL: Electrical & HVAC",
-   "from": "DeLauter Development",
-   "received": "Mon 3:38 PM"
-  },
-  {
-   "date": "2026-12-14",
-   "project": "UNF Alumni Drive Monument Sign Project",
-   "from": "Saboungi Construction",
-   "received": "Mon 3:18 PM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-16T08:26:44-05:00",
+ "updatedAt": "2026-12-16T09:26:15-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
