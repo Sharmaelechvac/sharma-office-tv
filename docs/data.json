@@ -57,6 +57,24 @@
  "newBids": [
   {
    "date": "2026-12-15",
+   "project": "2606 Harrison: Electrical & HVAC",
+   "from": "SGC Holdings",
+   "received": "Tue 6:15 PM"
+  },
+  {
+   "date": "2026-12-15",
+   "project": "2 Elm Loop, Ocala FL: HVAC Trim-Out & Startup",
+   "from": "Z Brothers",
+   "received": "Tue 4:55 PM"
+  },
+  {
+   "date": "2026-12-15",
+   "project": "2 Elm Loop, Ocala FL: Electrical Trim-Out & Fixtures",
+   "from": "Z Brothers",
+   "received": "Tue 4:55 PM"
+  },
+  {
+   "date": "2026-12-15",
    "project": "Dunkin' Way Point, St Cloud: Electrical & HVAC",
    "from": "CCS Construction",
    "received": "Tue 2:31 PM"
@@ -90,24 +108,6 @@
    "project": "Webster Playground Enhancement Project: Electrical",
    "from": "Saboungi Construction",
    "received": "Mon 8:29 AM"
-  },
-  {
-   "date": "2026-12-11",
-   "project": "Construct LINAC Room & Support Space at Lake Nona Orlando FL: HVAC",
-   "from": "Pacific Construction Services LLC",
-   "received": "Fri 3:43 PM"
-  },
-  {
-   "date": "2026-12-10",
-   "project": "Shake Shack - Melbourne (Tenant Buildout)",
-   "from": "FRONTIER Building",
-   "received": "Thu 3:29 PM"
-  },
-  {
-   "date": "2026-12-10",
-   "project": "Gillheeney",
-   "from": "Licciardello Construction Inc.",
-   "received": "Thu 2:29 PM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-15T15:56:24-05:00",
+ "updatedAt": "2026-12-15T19:27:30-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
