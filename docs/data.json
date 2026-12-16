@@ -56,6 +56,12 @@
  ],
  "newBids": [
   {
+   "date": "2026-12-16",
+   "project": "OC Corrections BRC Staff Showers: Electrical",
+   "from": "S.A Casey Construction, Inc.",
+   "received": "Wed 7:58 AM"
+  },
+  {
    "date": "2026-12-15",
    "project": "TIFA Winter Park: Electrical & HVAC",
    "from": "EXJ Root",
@@ -102,12 +108,6 @@
    "project": "UNF Alumni Drive Monument Sign Project",
    "from": "Saboungi Construction",
    "received": "Mon 3:18 PM"
-  },
-  {
-   "date": "2026-12-14",
-   "project": "Stanton Optical 378 Clermont, FL: Electrical & HVAC",
-   "from": "Horizon Retail Construction",
-   "received": "Mon 1:52 PM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-16T07:40:20-05:00",
+ "updatedAt": "2026-12-16T08:26:44-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
