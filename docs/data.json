@@ -57,6 +57,12 @@
  "newBids": [
   {
    "date": "2026-12-15",
+   "project": "TIFA Winter Park: Electrical & HVAC",
+   "from": "EXJ Root",
+   "received": "Tue 9:46 PM"
+  },
+  {
+   "date": "2026-12-15",
    "project": "2606 Harrison: Electrical & HVAC",
    "from": "SGC Holdings",
    "received": "Tue 6:15 PM"
@@ -102,12 +108,6 @@
    "project": "Stanton Optical 378 Clermont, FL: Electrical & HVAC",
    "from": "Horizon Retail Construction",
    "received": "Mon 1:52 PM"
-  },
-  {
-   "date": "2026-12-14",
-   "project": "Webster Playground Enhancement Project: Electrical",
-   "from": "Saboungi Construction",
-   "received": "Mon 8:29 AM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-15T19:27:30-05:00",
+ "updatedAt": "2026-12-16T04:58:01-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
