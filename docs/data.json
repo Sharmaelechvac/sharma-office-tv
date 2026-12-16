@@ -57,6 +57,36 @@
  "newBids": [
   {
    "date": "2026-12-16",
+   "project": "Connect Church",
+   "from": "Kingdom Construction",
+   "received": "Wed 3:03 PM"
+  },
+  {
+   "date": "2026-12-16",
+   "project": "Take 5 Oil Change Facility - Highland City, FL: HVAC",
+   "from": "JBS Management Group",
+   "received": "Wed 3:01 PM"
+  },
+  {
+   "date": "2026-12-16",
+   "project": "Take 5 - Highland City: HVAC",
+   "from": "Great Southern Constructors LLC",
+   "received": "Wed 2:51 PM"
+  },
+  {
+   "date": "2026-12-16",
+   "project": "Take 5 - Highland City: Electrical",
+   "from": "Great Southern Constructors LLC",
+   "received": "Wed 2:47 PM"
+  },
+  {
+   "date": "2026-12-16",
+   "project": "Vega Residence",
+   "from": "Licciardello Construction Inc.",
+   "received": "Wed 2:39 PM"
+  },
+  {
+   "date": "2026-12-16",
    "project": "Suwannee County Fairgrounds Livestock Building: Electrical & HVAC",
    "from": "FSV Construction Company",
    "received": "Wed 8:57 AM"
@@ -78,36 +108,6 @@
    "project": "TIFA Winter Park: Electrical & HVAC",
    "from": "EXJ Root",
    "received": "Tue 9:46 PM"
-  },
-  {
-   "date": "2026-12-15",
-   "project": "2606 Harrison: Electrical & HVAC",
-   "from": "SGC Holdings",
-   "received": "Tue 6:15 PM"
-  },
-  {
-   "date": "2026-12-15",
-   "project": "2 Elm Loop, Ocala FL: HVAC Trim-Out & Startup",
-   "from": "Z Brothers",
-   "received": "Tue 4:55 PM"
-  },
-  {
-   "date": "2026-12-15",
-   "project": "2 Elm Loop, Ocala FL: Electrical Trim-Out & Fixtures",
-   "from": "Z Brothers",
-   "received": "Tue 4:55 PM"
-  },
-  {
-   "date": "2026-12-15",
-   "project": "Dunkin' Way Point, St Cloud: Electrical & HVAC",
-   "from": "CCS Construction",
-   "received": "Tue 2:31 PM"
-  },
-  {
-   "date": "2026-12-15",
-   "project": "Ross E Jeffries ES Fire Alarm Replacement: Direct-Digital Control System for HVAC",
-   "from": "Foresight Construction Group, Inc.",
-   "received": "Tue 10:57 AM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-16T12:00:56-05:00",
+ "updatedAt": "2026-12-16T15:27:54-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
