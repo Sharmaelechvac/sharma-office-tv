@@ -57,6 +57,12 @@
  "newBids": [
   {
    "date": "2026-12-16",
+   "project": "Mister Car Wash Bayside FL: HVAC",
+   "from": "MEC General Contractors",
+   "received": "Wed 4:37 PM"
+  },
+  {
+   "date": "2026-12-16",
    "project": "Connect Church",
    "from": "Kingdom Construction",
    "received": "Wed 3:03 PM"
@@ -102,12 +108,6 @@
    "project": "OC Corrections BRC Staff Showers: Electrical",
    "from": "S.A Casey Construction, Inc.",
    "received": "Wed 7:58 AM"
-  },
-  {
-   "date": "2026-12-15",
-   "project": "TIFA Winter Park: Electrical & HVAC",
-   "from": "EXJ Root",
-   "received": "Tue 9:46 PM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-16T15:57:29-05:00",
+ "updatedAt": "2026-12-16T17:24:54-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
