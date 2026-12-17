@@ -56,6 +56,18 @@
  ],
  "newBids": [
   {
+   "date": "2026-12-17",
+   "project": "Tri County Pet CT: HVAC",
+   "from": "Blackwater Construction",
+   "received": "Thu 10:15 AM"
+  },
+  {
+   "date": "2026-12-17",
+   "project": "Tri County Pet CT: Electrical",
+   "from": "Blackwater Construction",
+   "received": "Thu 10:15 AM"
+  },
+  {
    "date": "2026-12-16",
    "project": "Mister Car Wash Bayside FL: HVAC",
    "from": "MEC General Contractors",
@@ -96,18 +108,6 @@
    "project": "Suwannee County Fairgrounds Livestock Building: Electrical & HVAC",
    "from": "FSV Construction Company",
    "received": "Wed 8:57 AM"
-  },
-  {
-   "date": "2026-12-16",
-   "project": "Lakeland Airport Terminal Hold Room Expansion: Electrical & HVAC",
-   "from": "FSV Construction Company",
-   "received": "Wed 8:29 AM"
-  },
-  {
-   "date": "2026-12-16",
-   "project": "OC Corrections BRC Staff Showers: Electrical",
-   "from": "S.A Casey Construction, Inc.",
-   "received": "Wed 7:58 AM"
   }
  ],
  "tasks": [
@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-17T07:00:28-05:00",
+ "updatedAt": "2026-12-17T11:25:20-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
