@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-19T07:38:07-05:00",
+ "updatedAt": "2026-12-20T07:37:56-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
@@ -138,16 +138,9 @@
    ]
   }
  ],
- "mySchedule": [
-  {
-   "date": "2026-12-19",
-   "time": "7:00 PM",
-   "title": "ICE! featuring The Polar Express — Gaylord Palms",
-   "location": "Gaylord Palms Resort, 6000 W Osceola Pkwy, Kissimmee, FL"
-  }
- ],
+ "mySchedule": [],
  "todayInspections": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "entries": []
  }
 }
