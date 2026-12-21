@@ -118,7 +118,7 @@
   "2026-11-23"
  ],
  "toSchedule": [],
- "updatedAt": "2026-12-20T07:37:56-05:00",
+ "updatedAt": "2026-12-21T07:39:20-05:00",
  "toScheduleGroups": [
   {
    "heading": "EXJ ROOT ROUGHS — READY DATES",
@@ -138,9 +138,47 @@
    ]
   }
  ],
- "mySchedule": [],
+ "mySchedule": [
+  {
+   "date": "2026-12-21",
+   "time": "6:15 PM",
+   "title": "Reservation at Orlando - Millenia",
+   "location": "Orlando - Millenia, 4200 Conroy Rd, Orlando, FL"
+  }
+ ],
  "todayInspections": {
-  "date": "2026-12-20",
-  "entries": []
+  "date": "2026-12-21",
+  "entries": [
+   {
+    "time": "Requested",
+    "trade": "electrical",
+    "type": "Electrical — Rough Electrical",
+    "address": "498 Marion Oaks Golf Rd, Ocala, FL 34473",
+    "permit": "BLDR-26-09-25458",
+    "inspector": "Joseph West",
+    "contact": "Marion Building Safety (352) 438-2400",
+    "note": "Rough Electrical #288014-2026 — re-inspection requested for Mon Dec 21 after Dec 17 disapproval (exhaust fan not mounted/wired) · No time published · Crew covers"
+   },
+   {
+    "time": "Requested",
+    "trade": "hvac",
+    "type": "HVAC — Rough Mechanical",
+    "address": "498 Marion Oaks Golf Rd, Ocala, FL 34473",
+    "permit": "BLDR-26-09-25458",
+    "inspector": "Joseph West",
+    "contact": "Marion Building Safety (352) 438-2400",
+    "note": "Rough Mechanical #288015-2026 — requested for Mon Dec 21 · No time published · Crew covers"
+   },
+   {
+    "time": "Requested",
+    "trade": "electrical",
+    "type": "Electrical — Rough Electrical",
+    "address": "601 Marion Oaks Golf Rd, Ocala, FL 34473",
+    "permit": "BLDR-26-09-23992",
+    "inspector": "Joseph West",
+    "contact": "Marion Building Safety (352) 438-2400",
+    "note": "Rough Electrical #288012-2026 — re-inspection requested for Mon Dec 21 after Dec 17 disapproval (not ready, workers on site) · No time published · Crew covers"
+   }
+  ]
  }
 }
